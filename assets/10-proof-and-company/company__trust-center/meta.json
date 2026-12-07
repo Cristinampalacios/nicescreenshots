@@ -1,0 +1,117 @@
+{
+ "category": "10-proof-and-company",
+ "url": "https://www.nice.com/company/trust-center",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-investor-highlights.png",
+  "sections/03-explore-cards.png",
+  "sections/04-two-column-section.png",
+  "sections/05-success-stories.png",
+  "sections/06-related-resources.png",
+  "sections/07-cta-section.png",
+  "sections/08-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "NiCE Trust Center | Security, Compliance & Reliability",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-hero-background_efc054.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/09/hero-background_efc054.webp"
+  },
+  {
+   "file": "site-images/05-hero-background-mob.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/09/hero-background-mob.webp"
+  },
+  {
+   "file": "site-images/06-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F10%2Ftrust-center-2.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F09%2Fhover-bg-2-1.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F09%2Fhover-bg-1-1.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F09%2Fb2d9af132a2785f0c74d70a8650f803f6d33b010-1.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0b535447868903be97de8ed1b485dbc7c9e255e3-1.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-211la-thumbnail.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/10/211la-thumbnail.jpg"
+  },
+  {
+   "file": "site-images/12-211la-thumbnail-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/10/211la-thumbnail-mobile.jpg"
+  },
+  {
+   "file": "site-images/13-Vera-Bradley-1536x1000-Tablet-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/07/Vera-Bradley-1536x1000-Tablet-1.jpg"
+  },
+  {
+   "file": "site-images/14-Vera-Bradley-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Vera-Bradley-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/15-Case_Study_Home.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/08/Case_Study_Home.jpg"
+  },
+  {
+   "file": "site-images/16-home.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/08/home.jpg"
+  },
+  {
+   "file": "site-images/17-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F09%2Face9e7c419c20958a13fc33c254d7befc37f10c1.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/18-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F09%2Ff0328bb14c27d1864c756acd652f0fea1fc23516.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/19-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F09%2Fd69efd2f2aa86f46a0b74b3b2c9b29ebda5cf82e.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/20-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/09/bg.webp"
+  },
+  {
+   "file": "site-images/21-stat-employees-gradient.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/09/stat-employees-gradient.webp"
+  },
+  {
+   "file": "site-images/22-stat-revenue-gradient.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/09/stat-revenue-gradient.webp"
+  },
+  {
+   "file": "site-images/23-stat-customers-gradient.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/09/stat-customers-gradient.webp"
+  },
+  {
+   "file": "site-images/24-939540f4cd3b3fde9230a2b8734a24722667400e.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/09/939540f4cd3b3fde9230a2b8734a24722667400e.webp"
+  }
+ ]
+}

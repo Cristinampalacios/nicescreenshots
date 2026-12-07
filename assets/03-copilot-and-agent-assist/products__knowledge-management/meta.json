@@ -1,0 +1,121 @@
+{
+ "category": "03-copilot-and-agent-assist",
+ "url": "https://www.nice.com/products/knowledge-management",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-tabs-vertical.png",
+  "sections/04-video-section-nova.png",
+  "sections/05-success-stories.png",
+  "sections/06-related-resources.png",
+  "sections/07-cta-section.png",
+  "sections/08-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Knowledge Management for Customer Service Teams | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-knowledge-management-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/knowledge-management-desktop.jpg"
+  },
+  {
+   "file": "site-images/05-knowledge-management-tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/knowledge-management-tablet.jpg"
+  },
+  {
+   "file": "site-images/06-knowledge-management-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/knowledge-management-mobile.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fknowledge-management-fg-image-new.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fknowledge-Management-thumbnail_v2.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Knowledge-Management-V1-1000X682_-AI-enhanced-search.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Knowledge-Management-V1-1000X682_Intelligent-content-creation.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Knowledge-Management-V1-1000X682_Unified-knowledge.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Knowledge-Management-V1-1000X682_Enterprise-AI-scalability.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Knowledge-Management_Product-Benefits-Image_V1-1000X682.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/14-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Copilot-for-Agents-V2-1000X682_Contextual-knowledge.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/15-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F12%2FNICE-Product-page-Images_Sabra-1000X682_Deep-ecosystem-integration-.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/16-nice-demo-video-knowledge-management-thumb-1400px-1.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/nice-demo-video-knowledge-management-thumb-1400px-1.png"
+  },
+  {
+   "file": "site-images/17-Proofpoint-1060x592-Case-Study.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Proofpoint-1060x592-Case-Study.jpg"
+  },
+  {
+   "file": "site-images/18-Proofpoint-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Proofpoint-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/19-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fimage1_5ee5d3.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/20-case-study-hyatt-case-study-thumbnail.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/12/case-study-hyatt-case-study-thumbnail.jpg"
+  },
+  {
+   "file": "site-images/21-case-study-hyatt-case-study-thumbnail-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/12/case-study-hyatt-case-study-thumbnail-mobile.jpg"
+  },
+  {
+   "file": "site-images/22-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-knowledge-management-resources-1-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/23-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-knowledge-management-resources-3-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/24-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-knowledge-management-resources-2-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/25-cta-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/cta-bg.webp"
+  }
+ ]
+}

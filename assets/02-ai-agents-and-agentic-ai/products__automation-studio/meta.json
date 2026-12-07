@@ -1,0 +1,57 @@
+{
+ "category": "02-ai-agents-and-agentic-ai",
+ "url": "https://www.nice.com/products/automation-studio",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero.png",
+  "sections/02-two-column-section.png",
+  "sections/03-contact-us.png",
+  "sections/04-related-resources.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Automation Studio | NiCE CX Products",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-Level-3_Products_Automation-Studio_Desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/05/Level-3_Products_Automation-Studio_Desktop.jpg"
+  },
+  {
+   "file": "site-images/05-Level-3_Products_Automation-Studio_Tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/05/Level-3_Products_Automation-Studio_Tablet.jpg"
+  },
+  {
+   "file": "site-images/06-level-3_products_automation-stud-mobile-760x700-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/05/level-3_products_automation-stud-mobile-760x700-1.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2024%2F05%2Fpromo-40_60-4-1.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2024%2F04%2Fwhite-papers.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2024%2F05%2Freport.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2024%2F05%2Ftestimonials.webp&w=1920&q=80"
+  }
+ ]
+}

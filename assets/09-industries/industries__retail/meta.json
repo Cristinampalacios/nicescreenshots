@@ -1,0 +1,115 @@
+{
+ "category": "09-industries",
+ "url": "https://www.nice.com/industries/retail",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-features.png",
+  "sections/04-video-section-nova.png",
+  "sections/05-tabs-vertical.png",
+  "sections/06-success-stories.png",
+  "sections/07-features.png",
+  "sections/08-related-resources.png",
+  "sections/09-cta-section.png",
+  "sections/10-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Retail & eCommerce Customer Experience Software | NiCE CX Solutions",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-retail-desktop_v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/retail-desktop_v2.jpg"
+  },
+  {
+   "file": "site-images/05-retail-tablet_v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/retail-tablet_v2.jpg"
+  },
+  {
+   "file": "site-images/06-retail-mobile_v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/retail-mobile_v2.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2FRetail-hero-image.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2FRetail-benefits-image.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-NICE-for-Retail-Overview-Video-Thumbnail.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/12/NICE-for-Retail-Overview-Video-Thumbnail.jpg"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2FSpecialty-Retail-and-DTC.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2FeCommerce-and-Marketplace.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2FBig-Box-and-Home-Improvement.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2FGrocery-CPG-and-Consumer-Electronics.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/14-industries-retail-success-stories-desktop-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/06/industries-retail-success-stories-desktop-1.jpg"
+  },
+  {
+   "file": "site-images/15-industries-retail-success-stories-mobile-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/06/industries-retail-success-stories-mobile-1.jpg"
+  },
+  {
+   "file": "site-images/16-industries-retail-success-stories-desktop-2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/06/industries-retail-success-stories-desktop-2.jpg"
+  },
+  {
+   "file": "site-images/17-industries-retail-success-stories-mobile-2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/06/industries-retail-success-stories-mobile-2.jpg"
+  },
+  {
+   "file": "site-images/18-industries-retail-success-stories-desktop-3.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/06/industries-retail-success-stories-desktop-3.jpg"
+  },
+  {
+   "file": "site-images/19-industries-retail-success-stories-mobile-3.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/06/industries-retail-success-stories-mobile-3.jpg"
+  },
+  {
+   "file": "site-images/20-industries-retail-success-stories-desktop-4.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/06/industries-retail-success-stories-desktop-4.jpg"
+  },
+  {
+   "file": "site-images/21-industries-retail-success-stories-mobile-4.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/06/industries-retail-success-stories-mobile-4.jpg"
+  },
+  {
+   "file": "site-images/22-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F06%2Findustries-retail-success-stories-desktop-4.jpg&w=3840&q=80"
+  },
+  {
+   "file": "site-images/23-partners-login-bg.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/partners-login-bg.png"
+  }
+ ]
+}

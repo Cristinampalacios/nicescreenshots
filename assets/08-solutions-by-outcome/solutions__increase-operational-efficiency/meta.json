@@ -1,0 +1,97 @@
+{
+ "category": "08-solutions-by-outcome",
+ "url": "https://www.nice.com/solutions/increase-operational-efficiency",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-features.png",
+  "sections/04-success-stories.png",
+  "sections/05-button-links.png",
+  "sections/06-related-resources.png",
+  "sections/07-cta-section.png",
+  "sections/08-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Contact Center Operational Efficiency | NiCE CXone",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-iinteraction-analytics-background-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/iinteraction-analytics-background-desktop.jpg"
+  },
+  {
+   "file": "site-images/05-iinteraction-analytics-background-tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/iinteraction-analytics-background-tablet.jpg"
+  },
+  {
+   "file": "site-images/06-iinteraction-analytics-background-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/iinteraction-analytics-background-mobile.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F05%2FReduce-Operational-Costs-foreground.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fengagement-orchestration-product-add-on-thumbnail.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-td-bank-success-story-desktop3.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/td-bank-success-story-desktop3.jpg"
+  },
+  {
+   "file": "site-images/10-td-bank-success-story-mobile3.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/td-bank-success-story-mobile3.jpg"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2022%2F10%2FTD_Bank.svg.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-lowes-success-story-desktop-1590x888-v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/lowes-success-story-desktop-1590x888-v2.jpg"
+  },
+  {
+   "file": "site-images/13-lowes-success-story-mobile-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/lowes-success-story-mobile-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/14-languageline-solutions-switches-from-avaya-to-flexible-scala",
+   "src": "https://resources.nice.com/wp-content/uploads/2023/12/languageline-solutions-switches-from-avaya-to-flexible-scalable-nice-cxone-solution-thumbnail.jpg"
+  },
+  {
+   "file": "site-images/15-languageline-solutions-switches-from-avaya-to-flexible-scala",
+   "src": "https://resources.nice.com/wp-content/uploads/2023/12/languageline-solutions-switches-from-avaya-to-flexible-scalable-nice-cxone-solution-foreground_v2.jpg"
+  },
+  {
+   "file": "site-images/16-ArrowXL-1060x592-Case-Study.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/ArrowXL-1060x592-Case-Study.jpg"
+  },
+  {
+   "file": "site-images/17-ARROWXL-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/ARROWXL-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/18-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FArrowXL-1060x592-Case-Study.jpg&w=3840&q=80"
+  },
+  {
+   "file": "site-images/19-ai-agents-for-sales-and-marketing-background-image-tablet.jp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/ai-agents-for-sales-and-marketing-background-image-tablet.jpg"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "category": "01-platform-cxone-mpower",
+ "url": "https://www.nice.com/platform/cloud-architecture",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-features.png",
+  "sections/04-tabs-vertical.png",
+  "sections/05-success-stories.png",
+  "sections/06-related-resources.png",
+  "sections/07-cta-section.png",
+  "sections/08-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "NiCE CXone Open Cloud Architecture | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-cloud-architecture-bg-mobile_v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/cloud-architecture-bg-mobile_v2.jpg"
+  },
+  {
+   "file": "site-images/05-cloud-architecture-bg-tablet._v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/cloud-architecture-bg-tablet._v2.jpg"
+  },
+  {
+   "file": "site-images/06-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F09%2FHeroBanner_490x515_H.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_-Cloud-Architecture_Product-Benefits-Image_V1-1000X682.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F07%2Fconnect-the-dots-improve-experiences-simplify-processes.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F08%2FCloudArchitectureWebpage_FeaturesAccordion_1-1_1000x682.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F08%2FCloudArchitectureWebpage_FeaturesAccordion_2_1000x682.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F08%2FCloudArchitectureWebpage_FeaturesAccordion_3_1000x682.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-Customer-Direct-2880x1000-Desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/Customer-Direct-2880x1000-Desktop.jpg"
+  },
+  {
+   "file": "site-images/14-DOJO-Case-Study-1060x592-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/DOJO-Case-Study-1060x592-1.jpg"
+  },
+  {
+   "file": "site-images/16-Vera-Bradley-1536x1000-Tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Vera-Bradley-1536x1000-Tablet.jpg"
+  },
+  {
+   "file": "site-images/17-Vera-Bradley-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Vera-Bradley-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/18-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-proactive-engagement-resources-3-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/19-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2Fnice-performance-management-resources-1-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/20-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-intelligent-virtual-agent-resources-3-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/21-cta-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/cta-bg.webp"
+  }
+ ]
+}

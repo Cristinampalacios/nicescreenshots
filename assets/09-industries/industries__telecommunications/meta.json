@@ -1,0 +1,73 @@
+{
+ "category": "09-industries",
+ "url": "https://www.nice.com/industries/telecommunications",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-video-section.png",
+  "sections/03-two-column-section.png",
+  "sections/04-two-column-section.png",
+  "sections/05-video-section.png",
+  "sections/06-stats-section.png",
+  "sections/07-related-resources.png",
+  "sections/08-contact-us.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Telecommunications Solutions | CX Solutions | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-telecommunications-bg-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/telecommunications-bg-desktop.jpg"
+  },
+  {
+   "file": "site-images/05-telecommunications-bg-tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/telecommunications-bg-tablet.jpg"
+  },
+  {
+   "file": "site-images/06-telecommunications-bg-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/telecommunications-bg-mobile.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2Ftelecommunications-foreground_v2.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2Fvideo-thumbnail-3.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2F953-1-2-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2F953-2.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fnice-solutions-case-study-tbaytel-1536x700-tablet.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fnice-solutions-case-study-telecom-1536x700-tablet.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fnice-solutions-case-study-nine-au-1536x700-tablet.webp&w=1920&q=80"
+  }
+ ]
+}

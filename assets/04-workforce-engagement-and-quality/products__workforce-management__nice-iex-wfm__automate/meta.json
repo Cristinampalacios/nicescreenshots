@@ -1,0 +1,143 @@
+{
+ "category": "04-workforce-engagement-and-quality",
+ "url": "https://www.nice.com/products/workforce-management/nice-iex-wfm/automate",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-features.png",
+  "sections/04-tabs-vertical.png",
+  "sections/05-video-section-nova.png",
+  "sections/06-success-stories.png",
+  "sections/07-button-links.png",
+  "sections/08-related-resources.png",
+  "sections/09-cta-section.png",
+  "sections/10-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Workforce Management Automation | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-Intelligent-Virtual-Agent-hero-background.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Intelligent-Virtual-Agent-hero-background.png"
+  },
+  {
+   "file": "site-images/05-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F09%2FEEM-header-image.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/06-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F09%2FWFM-EEM-Product-tour.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2FEEM-Real-time-productivity-Alerts.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2FEEM-Automated-WFM-Workflows.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2FEEM-Self-service-Access.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2FEEM-Dynamic-Schedule.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2FEEM-Customer-Centric-Scheduling.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2FEEM-Gamified-Shift-Incentives.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-WFM-EEM-Video-Thumb.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/WFM-EEM-Video-Thumb.jpg"
+  },
+  {
+   "file": "site-images/14-cvs-caremark-success-story-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/cvs-caremark-success-story-desktop.jpg"
+  },
+  {
+   "file": "site-images/15-cvs-caremark-success-story-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/cvs-caremark-success-story-mobile.jpg"
+  },
+  {
+   "file": "site-images/16-travel-and-leisure-success-story-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/travel-and-leisure-success-story-desktop.jpg"
+  },
+  {
+   "file": "site-images/17-travel-and-leisure-success-story-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/travel-and-leisure-success-story-mobile.jpg"
+  },
+  {
+   "file": "site-images/18-fiserv-success-story-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/fiserv-success-story-desktop.jpg"
+  },
+  {
+   "file": "site-images/19-fiserv-success-story-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/fiserv-success-story-mobile.jpg"
+  },
+  {
+   "file": "site-images/20-entain-success-story-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/entain-success-story-desktop.jpg"
+  },
+  {
+   "file": "site-images/21-entain-success-story-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/entain-success-story-mobile.jpg"
+  },
+  {
+   "file": "site-images/22-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fentain-success-story-desktop.jpg&w=3840&q=80"
+  },
+  {
+   "file": "site-images/23-pscu-success-story-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/pscu-success-story-desktop.jpg"
+  },
+  {
+   "file": "site-images/24-pscu-success-story-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/pscu-success-story-mobile.jpg"
+  },
+  {
+   "file": "site-images/25-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fpscu-success-story-desktop.jpg&w=3840&q=80"
+  },
+  {
+   "file": "site-images/26-fnbo-customer-stories-image-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/fnbo-customer-stories-image-desktop.jpg"
+  },
+  {
+   "file": "site-images/27-fnbo-customer-stories-image-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/fnbo-customer-stories-image-mobile.jpg"
+  },
+  {
+   "file": "site-images/28-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F04%2Ffnbo-customer-stories-image-desktop.jpg&w=3840&q=80"
+  },
+  {
+   "file": "site-images/29-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F09%2FWFM-EEM-Related-resource1.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/30-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F09%2FWFM-EEM-Related-resource2.jpg&w=1920&q=80"
+  }
+ ]
+}

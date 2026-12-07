@@ -1,0 +1,121 @@
+{
+ "category": "02-ai-agents-and-agentic-ai",
+ "url": "https://www.nice.com/products/ai-agents-for-self-service",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-features.png",
+  "sections/04-tabs-vertical.png",
+  "sections/05-tabs-vertical.png",
+  "sections/06-video-section-nova.png",
+  "sections/07-success-stories.png",
+  "sections/08-two-column-section.png",
+  "sections/09-related-resources.png",
+  "sections/10-button-links.png",
+  "sections/11-cta-section.png",
+  "sections/12-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "AI Agents for Customer Service & Self-Service | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-ai-agents-for-self-service-bg-desktop_v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/ai-agents-for-self-service-bg-desktop_v2.jpg"
+  },
+  {
+   "file": "site-images/05-ai-agents-for-self-service-bg-tablet_v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/ai-agents-for-self-service-bg-tablet_v2.jpg"
+  },
+  {
+   "file": "site-images/06-ai-agents-for-self-service-bg-mobile_v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/ai-agents-for-self-service-bg-mobile_v2.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fai-agents-for-self-service-product-benefits.gif&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F12%2FPersonalized-easy-conversations-thumbnail.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F12%2FSeamlessly-connected-knowledge-thumbnail.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F12%2FAny-mode-of-communication-thumbnail.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F12%2FSpecialized-agents-that-collaborate-thumbnail.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F12%2FData-driven-optimization-thumbnail.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F12%2FAutomatic-flow-builder-thumbnail.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/14-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F12%2FIntuitive-design-interface-thumbnail.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/15-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fevaluation-and-testing-dropdown-image_v3.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/16-Thys-demo-video-thumbnail.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/Thys-demo-video-thumbnail.jpg"
+  },
+  {
+   "file": "site-images/17-success-toyota-card-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/success-toyota-card-bg.webp"
+  },
+  {
+   "file": "site-images/18-success-toyota-card-bg-mobile.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/success-toyota-card-bg-mobile.webp"
+  },
+  {
+   "file": "site-images/19-success-stories-henkel-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/success-stories-henkel-desktop.jpg"
+  },
+  {
+   "file": "site-images/20-success-stories-henkel-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/success-stories-henkel-mobile.jpg"
+  },
+  {
+   "file": "site-images/21-success-stories-essent-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/success-stories-essent-desktop.jpg"
+  },
+  {
+   "file": "site-images/22-success-stories-essent-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/success-stories-essent-mobile.jpg"
+  },
+  {
+   "file": "site-images/23-cta-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/cta-bg.webp"
+  },
+  {
+   "file": "site-images/24-cloud-architecture-bg-tablet._v2_1a62b2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/10/cloud-architecture-bg-tablet._v2_1a62b2.jpg"
+  }
+ ]
+}

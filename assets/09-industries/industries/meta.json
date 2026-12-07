@@ -1,0 +1,42 @@
+{
+ "category": "09-industries",
+ "url": "https://www.nice.com/industries",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-features.png",
+  "sections/03-features.png",
+  "sections/04-features.png",
+  "sections/05-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "AI Customer Experience Solutions by Industry | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-industries-bg-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/industries-bg-desktop.jpg"
+  },
+  {
+   "file": "site-images/05-industries-bg-tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/industries-bg-tablet.jpg"
+  },
+  {
+   "file": "site-images/06-industries-bg-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/industries-bg-mobile.jpg"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "category": "05-analytics-and-voice-of-customer",
+ "url": "https://www.nice.com/ai-value-calculator",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-ai-value-calculator.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "AI Value Calculator | See the Value of AI in Customer Service",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-location_rectangle.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/location_rectangle.jpg"
+  },
+  {
+   "file": "site-images/05-location_square.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/location_square.jpg"
+  },
+  {
+   "file": "site-images/06-team_size_rectangle.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/team_size_rectangle.jpg"
+  },
+  {
+   "file": "site-images/07-team_size_square.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/team_size_square.jpg"
+  },
+  {
+   "file": "site-images/08-call_time_rectangle.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/call_time_rectangle.jpg"
+  },
+  {
+   "file": "site-images/09-call_time_square.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/call_time_square.jpg"
+  },
+  {
+   "file": "site-images/10-call_volume_rectangle.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/call_volume_rectangle.jpg"
+  },
+  {
+   "file": "site-images/11-call_volume_square.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/call_volume_square.jpg"
+  },
+  {
+   "file": "site-images/12-chat_volume_rectangle.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/chat_volume_rectangle.jpg"
+  },
+  {
+   "file": "site-images/13-chat_volume_square.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/chat_volume_square.jpg"
+  },
+  {
+   "file": "site-images/14-note_taking_rectangle.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/note_taking_rectangle.jpg"
+  },
+  {
+   "file": "site-images/15-note_taking_square.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/note_taking_square.jpg"
+  },
+  {
+   "file": "site-images/16-salary_rectangle.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/salary_rectangle.jpg"
+  },
+  {
+   "file": "site-images/17-salary_square.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/salary_square.jpg"
+  },
+  {
+   "file": "site-images/18-industry_rectangle.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/industry_rectangle.jpg"
+  },
+  {
+   "file": "site-images/19-industry_square.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/industry_square.jpg"
+  },
+  {
+   "file": "site-images/20-gradient_background.png",
+   "src": "https://www.nice.com/assets/ai-value-calculator/gradient_background.png"
+  },
+  {
+   "file": "site-images/21-video_bubble_background.mov",
+   "src": "https://www.nice.com/assets/ai-value-calculator/video_bubble_background.mov"
+  },
+  {
+   "file": "site-images/22-download-bg.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/download-bg.jpg"
+  },
+  {
+   "file": "site-images/23-video-gradient-bg.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/video-gradient-bg.jpg"
+  },
+  {
+   "file": "site-images/24-nice-ai-calculator-pdf-banner-new.jpg",
+   "src": "https://www.nice.com/assets/ai-value-calculator/nice-ai-calculator-pdf-banner-new.jpg"
+  }
+ ]
+}

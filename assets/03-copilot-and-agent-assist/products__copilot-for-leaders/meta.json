@@ -1,0 +1,97 @@
+{
+ "category": "03-copilot-and-agent-assist",
+ "url": "https://www.nice.com/products/copilot-for-leaders",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-features.png",
+  "sections/04-tabs-vertical.png",
+  "sections/05-success-stories.png",
+  "sections/06-related-resources.png",
+  "sections/07-cta-section.png",
+  "sections/08-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "AI Customer Experience Insights for Leaders | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-copilot-for-leaders-background-desktop-image.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/copilot-for-leaders-background-desktop-image.jpg"
+  },
+  {
+   "file": "site-images/05-copilot-for-leaders-background-tablet-image.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/copilot-for-leaders-background-tablet-image.jpg"
+  },
+  {
+   "file": "site-images/06-copilot-for-leaders-background-mobilet-image.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/copilot-for-leaders-background-mobilet-image.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fcopilot-for-leaders-foreground-image.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F11%2Fcopilot-for-leaders-demo-tour-v2.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fcopilot-for-leaders-dropdown-image-1.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fcopilot-for-leaders-dropdown-image-2.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fcopilot-for-leaders-dropdown-image-3.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fcopilot-for-leaders-dropdown-image-4.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fcopilot-for-leaders-dropdown-image-5.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/14-Open-Network-Exchange-ONE-1060x592-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/Open-Network-Exchange-ONE-1060x592-1.jpg"
+  },
+  {
+   "file": "site-images/15-Open-Network-Exchange-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Open-Network-Exchange-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/16-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-wfm-resources-1-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/17-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-intelligent-virtual-agent-resources-2-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/18-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-omnichannel-routing-resources-1-1-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/19-cta-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/cta-bg.webp"
+  }
+ ]
+}

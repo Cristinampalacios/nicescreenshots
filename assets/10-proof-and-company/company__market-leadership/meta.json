@@ -1,0 +1,87 @@
+{
+ "category": "10-proof-and-company",
+ "url": "https://www.nice.com/company/market-leadership",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-investor-highlights.png",
+  "sections/03-success-stories.png",
+  "sections/04-awards.png",
+  "sections/05-trusted-logos.png",
+  "sections/06-cta-section.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Market Leadership | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-Hero-background.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/12/Hero-background.webp"
+  },
+  {
+   "file": "site-images/05-Hero-mob.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/12/Hero-mob.webp"
+  },
+  {
+   "file": "site-images/06-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F12%2Finvisible.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/07-gartner-mq-ccaas-oct-2026-beige.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/12/gartner-mq-ccaas-oct-2026-beige.webp"
+  },
+  {
+   "file": "site-images/08-Figure_1_Magic_Quadrant_for_Contact_Center_as_a_Service-1.we",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/12/Figure_1_Magic_Quadrant_for_Contact_Center_as_a_Service-1.webp"
+  },
+  {
+   "file": "site-images/09-forrester_wave_on_background.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/12/forrester_wave_on_background.webp"
+  },
+  {
+   "file": "site-images/10-forrester-wave-q2-2026-transparent_1-e1794922175787.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/12/forrester-wave-q2-2026-transparent_1-e1794922175787.webp"
+  },
+  {
+   "file": "site-images/11-idc-marketscape-ccaas-2026-beige.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/12/idc-marketscape-ccaas-2026-beige.webp"
+  },
+  {
+   "file": "site-images/12-MarketScape.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/12/MarketScape.webp"
+  },
+  {
+   "file": "site-images/13-gradient-4PcCy54YVqCO-1.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/12/gradient-4PcCy54YVqCO-1.webp"
+  },
+  {
+   "file": "site-images/14-gradient-1.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/12/gradient-1.webp"
+  },
+  {
+   "file": "site-images/15-gradient-2.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/12/gradient-2.webp"
+  },
+  {
+   "file": "site-images/16-gradient-3.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/12/gradient-3.webp"
+  },
+  {
+   "file": "site-images/17-gradient-4.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/12/gradient-4.webp"
+  }
+ ]
+}

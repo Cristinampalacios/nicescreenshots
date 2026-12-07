@@ -1,0 +1,2090 @@
+[
+ {
+  "page": "https://docs.cognigy.com/agent-copilot/deploy/nice-aah",
+  "page_title": "NiCE CXone AAH - Cognigy Documentation",
+  "file": "agent-copilot/agent-copilot__deploy__nice-aah/01-nice-aah.png",
+  "alt": "NiCE CXone AAH Endpoint configuration panel in Cognigy",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/XR_M-e7D1qrdlxPt/_assets/ai/deploy/endpoint-reference/nice-aah.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/administer/access/admin-center/dashboard",
+  "page_title": "Admin Center dashboard - Cognigy Documentation",
+  "file": "ai__administer/ai__administer__access__admin-center__dashboard/01-billable-conversations.png",
+  "alt": "Billable conversations chart in the Admin Center Dashboard",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/administer/access/billable-conversations.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/administer/access/admin-center/dashboard",
+  "page_title": "Admin Center dashboard - Cognigy Documentation",
+  "file": "ai__administer/ai__administer__access__admin-center__dashboard/02-knowledge-ai.png",
+  "alt": "Knowledge AI metrics chart showing queries and chunks usage",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/administer/access/knowledge-ai.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/analyze/collecting-data",
+  "page_title": "Collecting data - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__analyze__collecting-data/01-analytics-data-flow.png",
+  "alt": "Analytics data flow from user input through NLU processing to database storage",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/analyze/analytics-data-flow.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/analyze/goals-and-tasks/overview",
+  "page_title": "Goals and tasks - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__analyze__goals-and-tasks__overview/01-life-cycle.png",
+  "alt": "Life cycle of goals and tasks from definition to analysis",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/analyze/goals/life-cycle.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/amazon-alexa",
+  "page_title": "Amazon Alexa - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__amazon-alexa/01-alexa.png",
+  "alt": "Amazon Alexa Endpoint configuration in Cognigy",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/alexa.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/amazon-lex",
+  "page_title": "Amazon Lex - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__amazon-lex/01-amazon-lex.png",
+  "alt": "Amazon Lex Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/amazon-lex.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/avaya-cpaas",
+  "page_title": "Avaya CPaaS - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__avaya-cpaas/01-avaya-cpaas.png",
+  "alt": "Avaya CPaaS Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/avaya-cpaas.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/azure-bot-services",
+  "page_title": "Azure Bot Service - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__azure-bot-services/01-azure-bot-services.png",
+  "alt": "Azure Bot Service endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/azure-bot-services.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/bandwidth",
+  "page_title": "Bandwidth - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__bandwidth/01-bandwidth.png",
+  "alt": "Bandwidth Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/bandwidth.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/dialogflow",
+  "page_title": "Dialogflow - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__dialogflow/01-dialogflow.png",
+  "alt": "Dialogflow Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/dialogflow.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/facebook-messenger",
+  "page_title": "Facebook (Meta) Messenger - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__facebook-messenger/01-facebook-messenger.png",
+  "alt": "Facebook Messenger Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/facebook-messenger.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/genesys",
+  "page_title": "Genesys - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__genesys/01-genesys-flow-example.webp",
+  "alt": "Genesys inbound message flow configuration example",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/brIiHhz5pSIgeMSm/_assets/ai/deploy/endpoint-reference/genesys-flow-example.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/intercom",
+  "page_title": "Intercom - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__intercom/01-intercom.png",
+  "alt": "Intercom Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/intercom.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/line-messenger",
+  "page_title": "LINE - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__line-messenger/01-line.png",
+  "alt": "LINE Messenger Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/line.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/microsoft-teams",
+  "page_title": "Microsoft Teams - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__microsoft-teams/01-teams.png",
+  "alt": "Microsoft Teams Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/teams.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/nice-aah",
+  "page_title": "NiCE CXone AAH - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__nice-aah/01-nice-aah.png",
+  "alt": "NiCE CXone Agent Assist Hub Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/XR_M-e7D1qrdlxPt/_assets/ai/deploy/endpoint-reference/nice-aah.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/personal-agent-protocol",
+  "page_title": "Personal Agent Protocol - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__personal-agent-protocol/01-personal-agent-protocol.png",
+  "alt": "Personal Agent Protocol endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/zE3kcOXzJnuuvkM9/_assets/ai/deploy/endpoint-reference/personal-agent-protocol.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/rest",
+  "page_title": "REST - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__rest/01-REST.png",
+  "alt": "REST endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/REST.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/ringcentral-engage",
+  "page_title": "RingCentral Engage - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__ringcentral-engage/01-ring-central-engage.png",
+  "alt": "RingCentral Engage Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/ring-central-engage.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/slack",
+  "page_title": "Slack - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__slack/01-slack.png",
+  "alt": "Slack Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/slack.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/sunshine-conversations",
+  "page_title": "Sunshine Conversations - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__sunshine-conversations/01-sunshine-conversations.png",
+  "alt": "Sunshine Conversations Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/sunshine-conversations.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/twilio",
+  "page_title": "Twilio - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__twilio/01-twilio.png",
+  "alt": "Twilio Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/twilio.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/twilio-sms",
+  "page_title": "Twilio SMS - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__twilio-sms/01-twilio.png",
+  "alt": "Twilio SMS Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/twilio.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/userlike",
+  "page_title": "Userlike - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__userlike/01-userlike.png",
+  "alt": "Userlike Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/userlike.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/voice-copilot",
+  "page_title": "Voice Copilot - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__voice-copilot/01-voice-copilot.png",
+  "alt": "Voice Copilot Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/deploy/endpoint-reference/voice-copilot.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/webhook",
+  "page_title": "Webhook - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__webhook/01-webhook.png",
+  "alt": "Webhook endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/kRoeN5SI_WzAukT3/_assets/ai/deploy/endpoint-reference/webhook.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/whatsapp",
+  "page_title": "WhatsApp - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__whatsapp/01-whatsApp-endpoint.png",
+  "alt": "WhatsApp endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/kRoeN5SI_WzAukT3/_assets/ai/deploy/endpoint-reference/whatsApp-endpoint.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/workplace-by-fb",
+  "page_title": "Workplace by Facebook - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__workplace-by-fb/01-workplace.png",
+  "alt": "Workplace by Facebook Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/kRoeN5SI_WzAukT3/_assets/ai/deploy/endpoint-reference/workplace.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/zoom",
+  "page_title": "Zoom Contact Center - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__deploy__endpoint-reference__zoom/01-zoom.png",
+  "alt": "Zoom Contact Center Endpoint logo",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/kRoeN5SI_WzAukT3/_assets/ai/deploy/endpoint-reference/zoom.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/ai-agent-memory/overview",
+  "page_title": "AI agent memory - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__ai-agent-memory__overview/01-life-span.png",
+  "alt": "Comparison of Input, Context, and Profile object lifespans",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/zkuN4mfSk9TWL7kq/_assets/ai/develop/life-span.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/designing-agents",
+  "page_title": "Designing agents - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__designing-agents/01-design-agents.webp",
+  "alt": "Diagram of an agent and a flow. The agent contains a brand persona, knowledge, skills, guardrails, and tools. The flow contains conditions and branching, data handling, extensions and xApps, and a Flow Agent node. An arrow labeled Route to Flow tool leads from the agent to the flow, and an arrow labeled Agents node leads from the flow to the agent. Tools in the agent lead to external systems.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/RU4mdn5p5GN7u8AW/_assets/ai/develop/design-agents.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/flow-agents/design-time-and-run-time-features",
+  "page_title": "Design-time and run-time features - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__flow-agents__design-time-and-run-time-features/01-generating-lexicons.png",
+  "alt": "Lexicon editor with AI-generated keyphrases",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/kRoeN5SI_WzAukT3/_assets/ai/empower/generative-ai/generating-lexicons.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/flow-agents/design-time-and-run-time-features",
+  "page_title": "Design-time and run-time features - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__flow-agents__design-time-and-run-time-features/02-generating-flows.png",
+  "alt": "Flow with Nodes generated by Generative AI from a scenario",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/kRoeN5SI_WzAukT3/_assets/ai/empower/generative-ai/generating-flows.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/flow-agents/design-time-and-run-time-features",
+  "page_title": "Design-time and run-time features - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__flow-agents__design-time-and-run-time-features/03-generating-intent-sentences.png",
+  "alt": "AI-generated example sentences for an Intent",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/kRoeN5SI_WzAukT3/_assets/ai/empower/generative-ai/generating-intent-sentences.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/flow-agents/design-time-and-run-time-features",
+  "page_title": "Design-time and run-time features - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__flow-agents__design-time-and-run-time-features/04-generating-output.png",
+  "alt": "AI-enhanced output rephrasing settings in a Say Node",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/kRoeN5SI_WzAukT3/_assets/ai/empower/generative-ai/generating-output.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/flow-agents/voice",
+  "page_title": "Getting started with voice flow agents - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__flow-agents__voice/01-getting-started-voice.png",
+  "alt": "Voice flow agent conversation in the Interaction Panel with dial pad",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OcqlmLQ-_Mh92ha1/_assets/ai/develop/getting-started-voice.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/gen-ai-and-llms/llms",
+  "page_title": "Large language models (LLMs) - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__gen-ai-and-llms__llms/01-llm-entity-extract.png",
+  "alt": "LLM Entity Extract node tested in the Interaction Panel",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/kRoeN5SI_WzAukT3/_assets/ai/empower/llms/llm-entity-extract.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/gen-ai-and-llms/llms",
+  "page_title": "Large language models (LLMs) - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__gen-ai-and-llms__llms/02-copilot-sentiment-tile.png",
+  "alt": "Sentiment Analysis Tile widget in the Agent Copilot workspace",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/kRoeN5SI_WzAukT3/_assets/ai/empower/llms/copilot-sentiment-tile.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/knowledge-ai/activate",
+  "page_title": "Activate Knowledge AI - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__knowledge-ai__activate/01-knowledge-ai.png",
+  "alt": "Knowledge AI metrics in the Admin Center showing queries and chunks",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gMdd3UtLaZzJw9j6/_assets/ai/administer/access/knowledge-ai.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/knowledge-ai/knowledge-chunk/knowledge-chunk-editor",
+  "page_title": "Chunk editor - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__knowledge-ai__knowledge-chunk__knowledge-chunk-editor/01-chunk-editor.webp",
+  "alt": "Knowledge chunk editor showing numbered text fields for editing knowledge chunks",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/empower/knowledge-ai/knowledge-chunk/chunk-editor.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/knowledge-ai/overview",
+  "page_title": "Knowledge AI - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__knowledge-ai__overview/01-knowledge-hierarchy.png",
+  "alt": "Knowledge AI hierarchy from knowledge store to source to chunk",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/kRoeN5SI_WzAukT3/_assets/ai/empower/knowledge-ai/knowledge-hierarchy.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/nodes/node-search",
+  "page_title": "Node search - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__nodes__node-search/01-node-editor-with-highlighting.png",
+  "alt": "node editor with a highlighted field matching the node search text",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/xzKKSVUQG5P2_fcS/_assets/ai/develop/nodes/node-editor-with-highlighting.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/persona",
+  "page_title": "Persona - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__persona/01-ai-agent-job-configuration.webp",
+  "alt": "Flow agent job configuration with pre-filled instructions",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/kEbj-zxqpkQ0CWBJ/_assets/ai/overview/ai-agent-job-configuration.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/projects-and-flows/editor",
+  "page_title": "Flow editor - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__projects-and-flows__editor/01-flow-editor-c26.webp",
+  "alt": "Flow editor in the C26 UI showing the Ansel Flow chart. A Start Node leads to a Say Node, a Question Node, and a Lookup Node that branches into Default, Weather, Technology, Travel, and Food, then to Route to Agent, with chart controls at the bottom.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/RU4mdn5p5GN7u8AW/_assets/ai/develop/flows/flow-editor-c26.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/projects-and-flows/editor",
+  "page_title": "Flow editor - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__projects-and-flows__editor/02-sidebar-advanced-nlu-c26.webp",
+  "alt": "Expanded Advanced section in the left sidebar, listing NLU, NLU Connectors, Lexicons, Intent Trainer, Functions, Playbooks, and Proactive below the main navigation items.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/RU4mdn5p5GN7u8AW/_assets/ai/develop/flows/sidebar-advanced-nlu-c26.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/projects-and-flows/editor",
+  "page_title": "Flow editor - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__projects-and-flows__editor/03-flow-node-context-menu-c26.webp",
+  "alt": "Context menu opened on a Say Node in the Flow editor, listing Copy, Cut, Paste, Disable, Set Entrypoint, Add Comment, Start Discussion, Enable Mocking, and Delete.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/RU4mdn5p5GN7u8AW/_assets/ai/develop/flows/flow-node-context-menu-c26.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/develop/projects-and-flows/editor",
+  "page_title": "Flow editor - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__develop__projects-and-flows__editor/04-add-node-selector-c26.webp",
+  "alt": "Add Node selector in the Flow editor with the By Function tab open. It shows a search field, category tabs from All to Data, and the Basic Nodes Say, Question, If, Lookup, Code, Optional Question, Stop and Return, Wait for Input, and Add To Context.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/RU4mdn5p5GN7u8AW/_assets/ai/develop/flows/add-node-selector-c26.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/overview",
+  "page_title": "Agents - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__overview/01-agent-overview.webp",
+  "alt": "Diagram of an agent in Cognigy. The agent exchanges messages with the customer, routes to a Flow and back, and connects to HTTP and email services, MCP servers, and knowledge stores.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/overview/agent-overview.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/test/interaction-panel/chat",
+  "page_title": "Chat - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__test__interaction-panel__chat/01-interaction-panel-chat-tab-debug-mode.webp",
+  "alt": "Chat view of the interaction panel with Advanced mode on. A user message and the agent's reply are followed by four tracing spans: Pre-turn flow, Node, LLM call, and Response sent.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ztCNDqJaOlDFKHQX/_assets/ai/test/interaction-panel/interaction-panel-chat-tab-debug-mode.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/test/interaction-panel/overview",
+  "page_title": "Interaction panel - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__test__interaction-panel__overview/01-interaction-panel-open.webp",
+  "alt": "Three views of the interaction panel: the Test tab, the Info tab, and the Settings view. Callout 1 marks the header, callout 2 the Test and Info tabs, and callout 3 the Voice and Chat switch.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ztCNDqJaOlDFKHQX/_assets/ai/test/interaction-panel/interaction-panel-open.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/test/logs",
+  "page_title": "Logs - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__test__logs/01-logs.webp",
+  "alt": "Cognigy Logs page with the Live logging switch, the time range, the level filters, the search fields, and a list of log entries",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/test/logs.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/test/simulator/dashboard",
+  "page_title": "Simulator dashboard - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__test__simulator__dashboard/01-simulator-dashboard.webp",
+  "alt": "Simulator dashboard showing key metrics with indicators, bar charts, and tables of scheduled and recent simulations",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/test/simulator/simulator-dashboard.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/test/simulator/overview",
+  "page_title": "Simulator - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__test__simulator__overview/01-simulation-overview.webp",
+  "alt": "Simulations tab of the Simulator showing the results of one simulation: key metrics, turn distribution, LLM metrics, success criteria, and a table of simulation runs with the conversation of the selected run",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/test/simulator/simulation-overview.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/agents/test/simulator/simulations",
+  "page_title": "Simulations - Cognigy Documentation",
+  "file": "ai__agents/ai__agents__test__simulator__simulations/01-multivariate-simulation.webp",
+  "alt": "Multivariate test report showing the variant summary with a winner badge, the performance comparison table, token usage and latency charts, and the runs table",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/test/simulator/multivariate-simulation.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/directory",
+  "page_title": "Directory - Cognigy Documentation",
+  "file": "ai__directory/ai__directory/01-directory.webp",
+  "alt": "Directory page with the Extensions tab open, showing extension cards",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/RU4mdn5p5GN7u8AW/_assets/ai/develop/directory.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/escalate/agent-copilot",
+  "page_title": "Agent Copilot - Cognigy Documentation",
+  "file": "ai__escalate/ai__escalate__agent-copilot/01-agent-copilot-flow.webp",
+  "alt": "Agent Copilot flow with Knowledge Tile and other Copilot nodes",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/escalate/agent-copilot-flow.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/escalate/agent-copilot",
+  "page_title": "Agent Copilot - Cognigy Documentation",
+  "file": "ai__escalate/ai__escalate__agent-copilot/02-agent-copilot-standalone.png",
+  "alt": "Agent Copilot standalone workspace in a browser",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/y7NCKi0uLyVweOG-/_assets/ai/escalate/agent-copilot-standalone.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/escalate/agent-copilot",
+  "page_title": "Agent Copilot - Cognigy Documentation",
+  "file": "ai__escalate/ai__escalate__agent-copilot/03-agent-copilot-embedded.png",
+  "alt": "Agent Copilot tiles embedded in a contact center platform",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/y7NCKi0uLyVweOG-/_assets/ai/escalate/agent-copilot-embedded.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/escalate/handover-features/handover-status",
+  "page_title": "Handover status - Cognigy Documentation",
+  "file": "ai__escalate/ai__escalate__handover-features__handover-status/01-handover-status.webp",
+  "alt": "Lookup node with Handover Status after a Handover to Human Agent tool",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/escalate/handover-status.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/escalate/handover-features/real-time-queue-notifications",
+  "page_title": "Real-time queue notifications - Cognigy Documentation",
+  "file": "ai__escalate/ai__escalate__handover-features__real-time-queue-notifications/01-real-time-queue-notifications.webp",
+  "alt": "Flow configuration for real-time queue notifications with Say and Go To nodes",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/E7J_TZl63DS6FFRh/_assets/live-agent/conversation/real-time-queue-notifications.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/escalate/handover-features/user-inactivity-detection",
+  "page_title": "User inactivity detection and handling - Cognigy Documentation",
+  "file": "ai__escalate/ai__escalate__handover-features__user-inactivity-detection/01-1-handover-lookup.webp",
+  "alt": "Lookup node configured with Handover Status type",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/escalate/handover-reference/scenarios/1-handover-lookup.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/escalate/handover-features/user-inactivity-detection",
+  "page_title": "User inactivity detection and handling - Cognigy Documentation",
+  "file": "ai__escalate/ai__escalate__handover-features__user-inactivity-detection/02-2-handover-child-lookup.webp",
+  "alt": "Case node with active handover status value",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/escalate/handover-reference/scenarios/2-handover-child-lookup.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/escalate/handover-features/user-inactivity-detection",
+  "page_title": "User inactivity detection and handling - Cognigy Documentation",
+  "file": "ai__escalate/ai__escalate__handover-features__user-inactivity-detection/03-3-handover-second-child-lookup.webp",
+  "alt": "Case node with queue handover status value",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/escalate/handover-reference/scenarios/3-handover-second-child-lookup.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/escalate/handover-features/user-inactivity-detection",
+  "page_title": "User inactivity detection and handling - Cognigy Documentation",
+  "file": "ai__escalate/ai__escalate__handover-features__user-inactivity-detection/04-4-set-handover-inactivity.webp",
+  "alt": "Set Handover Inactivity node with timeout configuration",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/escalate/handover-reference/scenarios/4-set-handover-inactivity.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/escalate/handover-features/user-inactivity-detection",
+  "page_title": "User inactivity detection and handling - Cognigy Documentation",
+  "file": "ai__escalate/ai__escalate__handover-features__user-inactivity-detection/05-5-handover-go-to.webp",
+  "alt": "Go To node configured to return to the Lookup node",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/escalate/handover-reference/scenarios/5-handover-go-to.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/escalate/handover-features/user-inactivity-detection",
+  "page_title": "User inactivity detection and handling - Cognigy Documentation",
+  "file": "ai__escalate/ai__escalate__handover-features__user-inactivity-detection/06-6-handover-if.webp",
+  "alt": "If node handling inactivity with Say and Close Handover nodes",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/escalate/handover-reference/scenarios/6-handover-if.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/escalate/handover-features/user-inactivity-detection",
+  "page_title": "User inactivity detection and handling - Cognigy Documentation",
+  "file": "ai__escalate/ai__escalate__handover-features__user-inactivity-detection/07-7-handover-loop-back.webp",
+  "alt": "Go To node looping back after handling inactivity",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/escalate/handover-reference/scenarios/7-handover-loop-back.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/escalate/handover-reference/chatwoot",
+  "page_title": "Chatwoot - Cognigy Documentation",
+  "file": "ai__escalate/ai__escalate__handover-reference__chatwoot/01-inbox-create-api-channel-edit.png",
+  "alt": "Chatwoot API channel creation with webhook URL configuration",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/y7NCKi0uLyVweOG-/_assets/ai/escalate/handover-reference/chatwoot/inbox-create-api-channel-edit.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/escalate/handover-reference/genesys-cloud-open-messaging",
+  "page_title": "Genesys Cloud Open Messaging - Cognigy Documentation",
+  "file": "ai__escalate/ai__escalate__handover-reference__genesys-cloud-open-messaging/01-genesys-flow-sample.png",
+  "alt": "Cognigy flow with Lookup and Go To nodes for Genesys handover",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/y7NCKi0uLyVweOG-/_assets/ai/escalate/handover-reference/genesys/genesys-flow-sample.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/01-say-in-node.png",
+  "alt": "Text output configured in a Say Node",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/eCWTpPMMSEqv9wTC/_assets/ai/develop/node-reference/say-in-node.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/02-say-in-webchat.png",
+  "alt": "Text output rendered in Webchat",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/eCWTpPMMSEqv9wTC/_assets/ai/develop/node-reference/say-in-webchat.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/03-say-node-quick-replies.png",
+  "alt": "Quick replies configured in a Say Node",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/eCWTpPMMSEqv9wTC/_assets/ai/develop/node-reference/say-node-quick-replies.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/04-say-node-text-with-quick-reply.png",
+  "alt": "Quick reply button detailed settings",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/eCWTpPMMSEqv9wTC/_assets/ai/develop/node-reference/say-node-text-with-quick-reply.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/05-webchat-quick-reply-buttons.png",
+  "alt": "Quick reply buttons rendered in Webchat",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/xzKKSVUQG5P2_fcS/_assets/ai/develop/node-reference/webchat-quick-reply-buttons.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/06-gallery-say-node.png",
+  "alt": "Gallery carousel configured in a Say Node",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OU10XTKbB-9IwiZJ/_assets/ai/develop/node-reference/gallery-say-node.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/07-gallery-button-settings.png",
+  "alt": "Gallery card button settings in the Node editor",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OU10XTKbB-9IwiZJ/_assets/ai/develop/node-reference/gallery-button-settings.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/08-gallery-web-chat.png",
+  "alt": "Gallery carousel rendered in Webchat",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/jD73u_IBHRit9B59/_assets/ai/develop/node-reference/gallery-web-chat.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/09-buttons-in-editor-ai.png",
+  "alt": "Text with buttons configured in a Say Node",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OU10XTKbB-9IwiZJ/_assets/ai/develop/node-reference/buttons-in-editor-ai.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/10-text-with-buttons.png",
+  "alt": "Text with buttons detailed settings in the Node editor",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/eCWTpPMMSEqv9wTC/_assets/ai/develop/node-reference/text-with-buttons.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/11-test-with-buttons-in-web-chat.png",
+  "alt": "Text with buttons rendered in Webchat",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/eCWTpPMMSEqv9wTC/_assets/ai/develop/node-reference/test-with-buttons-in-web-chat.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/12-audio-and-details-in-say-node.png",
+  "alt": "Audio output configured in a Say Node",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OU10XTKbB-9IwiZJ/_assets/ai/develop/node-reference/audio-and-details-in-say-node.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/13-audio_in_webchat.png",
+  "alt": "Audio player rendered in Webchat",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OU10XTKbB-9IwiZJ/_assets/ai/develop/node-reference/audio_in_webchat.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/14-image.png",
+  "alt": "Image output configured in a Say Node",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/jD73u_IBHRit9B59/_assets/ai/develop/node-reference/image.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/15-image-in-webchat.png",
+  "alt": "Image rendered in Webchat",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/jD73u_IBHRit9B59/_assets/ai/develop/node-reference/image-in-webchat.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/16-video-in-say-node.png",
+  "alt": "Video output configured in a Say Node",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/eCWTpPMMSEqv9wTC/_assets/ai/develop/node-reference/video-in-say-node.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/17-video_in_web_chat.png",
+  "alt": "Video player rendered in Webchat",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/eCWTpPMMSEqv9wTC/_assets/ai/develop/node-reference/video_in_web_chat.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/for-developers/code/ai-default-channel-formats",
+  "page_title": "AI default channel formats - Cognigy Documentation",
+  "file": "ai__for-developers/ai__for-developers__code__ai-default-channel-formats/18-adaptive-card.png",
+  "alt": "Adaptive Card rendered in Webchat",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/zkuN4mfSk9TWL7kq/_assets/ai/develop/node-reference/adaptive-card.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/getting-started/navigate-the-platform",
+  "page_title": "Navigate the platform - Cognigy Documentation",
+  "file": "ai__getting-started/ai__getting-started__navigate-the-platform/01-main-page.webp",
+  "alt": "Cognigy main page with the projects sidebar, a greeting, recently opened projects, the activity feed, and product updates",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/overview/user-interface/main-page.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/getting-started/navigate-the-platform",
+  "page_title": "Navigate the platform - Cognigy Documentation",
+  "file": "ai__getting-started/ai__getting-started__navigate-the-platform/02-resource-page-card.webp",
+  "alt": "Endpoints resource page in the card view with the view toggle, search field, new endpoint button, status tabs, channel filter, and endpoint cards",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/overview/user-interface/resource-page-card.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/getting-started/navigate-the-platform",
+  "page_title": "Navigate the platform - Cognigy Documentation",
+  "file": "ai__getting-started/ai__getting-started__navigate-the-platform/03-resource-page-list.webp",
+  "alt": "Endpoints resource page in the list view with a table of endpoints showing the channel, name, status, and last edited columns",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/overview/user-interface/resource-page-list.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/getting-started/navigate-the-platform",
+  "page_title": "Navigate the platform - Cognigy Documentation",
+  "file": "ai__getting-started/ai__getting-started__navigate-the-platform/04-navigation-menu.webp",
+  "alt": "Navigation menu with the project selector, the design, test, deploy, contact profiles, manage, and advanced groups, and the docs, products, and user menu entries",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/overview/user-interface/navigation-menu.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/getting-started/platform-overview",
+  "page_title": "Platform overview - Cognigy Documentation",
+  "file": "ai__getting-started/ai__getting-started__platform-overview/01-tracing.webp",
+  "alt": "AI Agent Studio tracing view that lists the LLM calls and tool calls of a conversation, with the details of a selected call and a test chat panel.",
+  "width": 1000,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/pJng-psaetsmVitQ/_assets/ai/getting-started/platform-layers/tracing.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/getting-started/platform-overview",
+  "page_title": "Platform overview - Cognigy Documentation",
+  "file": "ai__getting-started/ai__getting-started__platform-overview/02-flow-editor.webp",
+  "alt": "AI Agent Studio flow editor with an agent node, a condition, and the node settings panel.",
+  "width": 1000,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/pJng-psaetsmVitQ/_assets/ai/getting-started/platform-layers/flow-editor.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/getting-started/platform-overview",
+  "page_title": "Platform overview - Cognigy Documentation",
+  "file": "ai__getting-started/ai__getting-started__platform-overview/03-agent-overview.webp",
+  "alt": "AI Agent Studio agent overview for the agent Naomi, with a summary, brand persona, direct tools, skills, and a test chat panel.",
+  "width": 1000,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/pJng-psaetsmVitQ/_assets/ai/getting-started/platform-layers/agent-overview.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/getting-started/platform-overview",
+  "page_title": "Platform overview - Cognigy Documentation",
+  "file": "ai__getting-started/ai__getting-started__platform-overview/04-agent-configuration.webp",
+  "alt": "AI Agent Studio agent configuration with instructions, brand persona, language model, and speech provider settings.",
+  "width": 1000,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/pJng-psaetsmVitQ/_assets/ai/getting-started/platform-layers/agent-configuration.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/getting-started/platform-overview",
+  "page_title": "Platform overview - Cognigy Documentation",
+  "file": "ai__getting-started/ai__getting-started__platform-overview/05-ai-assist.webp",
+  "alt": "AI Assist chat that asks what you want to build, with a three-step guide: draft your agent, test it, and go live.",
+  "width": 1000,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/pJng-psaetsmVitQ/_assets/ai/getting-started/platform-layers/ai-assist.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/platform-features/ai-assist",
+  "page_title": "AI assist - Cognigy Documentation",
+  "file": "ai__platform-features/ai__platform-features__ai-assist/01-ai-assist.webp",
+  "alt": "AI Assist panel with the prompt 'What do you want to build?', a message field, and suggested prompts",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/RU4mdn5p5GN7u8AW/_assets/ai/ai-assist/ai-assist.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/platform-features/nlu/intents/annotations",
+  "page_title": "Annotations - Cognigy Documentation",
+  "file": "ai__platform-features/ai__platform-features__nlu__intents__annotations/01-annotations.webp",
+  "alt": "Intent example sentence with annotated slot types highlighted",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/empower/nlu/intents/annotations.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/platform-features/nlu/slots/user-defined/lexicon",
+  "page_title": "Lexicon slots - Cognigy Documentation",
+  "file": "ai__platform-features/ai__platform-features__nlu__slots__user-defined__lexicon/01-lexicon-editor.webp",
+  "alt": "Lexicon editor with keyphrases, synonyms, slots, and data fields",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ROgMYmZkmnKB5Hx7/_assets/ai/empower/nlu/lexicon-editor.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/platform-features/tokens",
+  "page_title": "Tokens - Cognigy Documentation",
+  "file": "ai__platform-features/ai__platform-features__tokens/01-token-example.png",
+  "alt": "Text Token in a Node alongside its CognigyScript expression",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/xzKKSVUQG5P2_fcS/_assets/ai/develop/tokens/token-example.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ai/platform-features/translation-and-localization/real-time-translation",
+  "page_title": "Real-time translation - Cognigy Documentation",
+  "file": "ai__platform-features/ai__platform-features__translation-and-localization__real-time-translation/01-real-time-translation.png",
+  "alt": "Real-time translation between a German-speaking user and English-speaking agent",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/xzKKSVUQG5P2_fcS/_assets/ai/develop/translation-and-localization/real-time-translation.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/click-to-call/tutorials/selector-field",
+  "page_title": "Click To Call with a selector field - Cognigy Documentation",
+  "file": "click-to-call/click-to-call__tutorials__selector-field/01-selector-field.png",
+  "alt": "Complete Flow with AI Agent, Say, Wait for Input, and Resolve Tool Nodes",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/o6JdRyZbiP_8bvBr/_assets/click-to-call/tutorials/selector-field.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/click-to-call/tutorials/text-input-field",
+  "page_title": "Click To Call with a text input field - Cognigy Documentation",
+  "file": "click-to-call/click-to-call__tutorials__text-input-field/01-text-input-field.png",
+  "alt": "Complete Flow with AI Agent, Say, Question, Add To Context, and Resolve Tool Nodes",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/o6JdRyZbiP_8bvBr/_assets/click-to-call/tutorials/text-input-field.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/conversation-analyzer/basic-analysis",
+  "page_title": "Basic analysis - Cognigy Documentation",
+  "file": "insights/insights__conversation-analyzer__basic-analysis/01-basic-analysis.webp",
+  "alt": "Basic Analysis Dashboard Overview",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/zwJQIzhdljffKOLs/_assets/insights/conversation-analyzer/basic-analysis.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/conversation-analyzer/basic-analysis",
+  "page_title": "Basic analysis - Cognigy Documentation",
+  "file": "insights/insights__conversation-analyzer__basic-analysis/02-basic-analysis-criteria.webp",
+  "alt": "Basic Analysis Criteria Config",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/zwJQIzhdljffKOLs/_assets/insights/conversation-analyzer/basic-analysis-criteria.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/conversation-analyzer/custom-evaluation",
+  "page_title": "Custom evaluation - Cognigy Documentation",
+  "file": "insights/insights__conversation-analyzer__custom-evaluation/01-custom-evaluation.webp",
+  "alt": "Custom Evaluation Dashboard Overview",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/zwJQIzhdljffKOLs/_assets/insights/conversation-analyzer/custom-evaluation.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/conversation-analyzer/custom-evaluation",
+  "page_title": "Custom evaluation - Cognigy Documentation",
+  "file": "insights/insights__conversation-analyzer__custom-evaluation/02-custom-criteria.webp",
+  "alt": "Custom Criteria Config",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/zwJQIzhdljffKOLs/_assets/insights/conversation-analyzer/custom-criteria.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/conversation-analyzer/topic-discovery",
+  "page_title": "Topic discovery - Cognigy Documentation",
+  "file": "insights/insights__conversation-analyzer__topic-discovery/01-topic-discovery.webp",
+  "alt": "Topic Discovery Dashboard Overview",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/zwJQIzhdljffKOLs/_assets/insights/conversation-analyzer/topic-discovery.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/conversation-analyzer/topic-discovery",
+  "page_title": "Topic discovery - Cognigy Documentation",
+  "file": "insights/insights__conversation-analyzer__topic-discovery/02-evaluation-topic.webp",
+  "alt": "Topic Discovery Config",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/zwJQIzhdljffKOLs/_assets/insights/conversation-analyzer/evaluation-topic.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/conversation-analyzer/topic-discovery",
+  "page_title": "Topic discovery - Cognigy Documentation",
+  "file": "insights/insights__conversation-analyzer__topic-discovery/03-topic-hierarchy.webp",
+  "alt": "An AI-suggested topic appeared beneath the parent topic",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/90pZbV3Kqw9wlD8v/_assets/insights/conversation-analyzer/topic-hierarchy.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/dashboards/business",
+  "page_title": "Business dashboard - Cognigy Documentation",
+  "file": "insights/insights__dashboards__business/01-active-sessions.png",
+  "alt": "Bar chart comparing sessions handled by AI Agents versus those escalated to human agents",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/dashboards/active-sessions.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/explorers/conversations",
+  "page_title": "Conversations (former transcript explorer) - Cognigy Documentation",
+  "file": "insights/insights__explorers__conversations/01-overview.webp",
+  "alt": "Conversations interface showing a filtered list of sessions",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/zwJQIzhdljffKOLs/_assets/insights/explorers/conversations/overview.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/global-filters",
+  "page_title": "Global filters - Cognigy Documentation",
+  "file": "insights/insights__global-filters/01-global-filters.png",
+  "alt": "Global filter bar with time span, endpoint, snapshot, and locale options",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/global-filters.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/overview",
+  "page_title": "Cognigy Insights - Cognigy Documentation",
+  "file": "insights/insights__overview/01-overview.png",
+  "alt": "Cognigy Insights main interface with reports, explorers, and key metrics",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/overview.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/overview",
+  "page_title": "Cognigy Insights - Cognigy Documentation",
+  "file": "insights/insights__overview/02-overview-report.png",
+  "alt": "Overview report displayed after navigating from Cognigy to Insights",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/overview/overview-report.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/overview",
+  "page_title": "Cognigy Insights - Cognigy Documentation",
+  "file": "insights/insights__overview/03-insights-menu.webp",
+  "alt": "Insights left-side menu listing available reports and the Conversations explorer",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/zwJQIzhdljffKOLs/_assets/insights/insights-menu.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/engagement",
+  "page_title": "Engagement - Cognigy Documentation",
+  "file": "insights/insights__reports__engagement/01-engagement-report.png",
+  "alt": "Engagement report showing session metrics, ratings, and handover data",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/engagement/engagement-report.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/engagement",
+  "page_title": "Engagement - Cognigy Documentation",
+  "file": "insights/insights__reports__engagement/02-heatmap.png",
+  "alt": "Heat map showing handover frequency by time of day and day of week",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/engagement/heatmap.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/engagement",
+  "page_title": "Engagement - Cognigy Documentation",
+  "file": "insights/insights__reports__engagement/03-containment-rate.png",
+  "alt": "Bar chart showing the containment rate percentage over time",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/containment-rate.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/engagement",
+  "page_title": "Engagement - Cognigy Documentation",
+  "file": "insights/insights__reports__engagement/04-handovers-on-time.png",
+  "alt": "Line chart showing the number of handovers to human agents over time",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/engagement/handovers-on-time.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/engagement",
+  "page_title": "Engagement - Cognigy Documentation",
+  "file": "insights/insights__reports__engagement/05-positive-ratings.png",
+  "alt": "Line chart showing positive user ratings over time",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/engagement/positive-ratings.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/engagement",
+  "page_title": "Engagement - Cognigy Documentation",
+  "file": "insights/insights__reports__engagement/06-unique-contacts.png",
+  "alt": "Line chart showing the number of unique contacts per day",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/insights/reports/unique-contacts.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/goals",
+  "page_title": "Goals - Cognigy Documentation",
+  "file": "insights/insights__reports__goals/01-goals-report.webp",
+  "alt": "Goals report showing completion status, time saved, cost savings, and revenue metrics",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/Adpo-IiaOOVohB8q/_assets/insights/reports/goals/goals-report.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/goals",
+  "page_title": "Goals - Cognigy Documentation",
+  "file": "insights/insights__reports__goals/02-goals-performance.png",
+  "alt": "Bar chart showing goal completion counts broken down by incomplete, partial, and total",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/goals/goals-performance.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/goals",
+  "page_title": "Goals - Cognigy Documentation",
+  "file": "insights/insights__reports__goals/03-time-saved.png",
+  "alt": "Bar chart displaying hours saved per goal over the selected time span",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/goals/time-saved.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/goals",
+  "page_title": "Goals - Cognigy Documentation",
+  "file": "insights/insights__reports__goals/04-cost-savings.png",
+  "alt": "Bar chart displaying cost savings per goal over the selected time span",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/goals/cost-savings.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/goals",
+  "page_title": "Goals - Cognigy Documentation",
+  "file": "insights/insights__reports__goals/05-revenue-earned.png",
+  "alt": "Bar chart displaying revenue earned per goal over the selected time period",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/goals/revenue-earned.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/live-agent",
+  "page_title": "Live Agent - Cognigy Documentation",
+  "file": "insights/insights__reports__live-agent/01-live-agent-report.png",
+  "alt": "Live Agent report showing handover metrics, response times, and resolution data",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/xo1E5h0abykZz4vW/_assets/insights/reports/live-agent/live-agent-report.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/live-agent",
+  "page_title": "Live Agent - Cognigy Documentation",
+  "file": "insights/insights__reports__live-agent/02-handover-end-reason.png",
+  "alt": "Bar chart showing handover end reasons such as abandoned and resolved over time",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/live-agent/handover-end-reason.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/live-agent",
+  "page_title": "Live Agent - Cognigy Documentation",
+  "file": "insights/insights__reports__live-agent/03-label-summary.png",
+  "alt": "Bar chart summarizing conversation labels assigned by human agents",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/live-agent/label-summary.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/live-agent",
+  "page_title": "Live Agent - Cognigy Documentation",
+  "file": "insights/insights__reports__live-agent/04-live-agent-performance-times.png",
+  "alt": "Line chart comparing average first response time and resolution time for human agents",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/live-agent/live-agent-performance-times.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/nlu-performance",
+  "page_title": "NLU performance - Cognigy Documentation",
+  "file": "insights/insights__reports__nlu-performance/01-NLU-report.png",
+  "alt": "NLU Performance report showing intent scores, execution times, and slot metrics",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/nlu/NLU-report.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/nlu-performance",
+  "page_title": "NLU performance - Cognigy Documentation",
+  "file": "insights/insights__reports__nlu-performance/02-top-intents.png",
+  "alt": "Horizontal bar chart ranking the most frequently matched intents",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/nlu/top-intents.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/nlu-performance",
+  "page_title": "NLU performance - Cognigy Documentation",
+  "file": "insights/insights__reports__nlu-performance/03-top_slots.png",
+  "alt": "Horizontal bar chart showing the most frequently filled slots",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/insights/reports/top_slots.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/nlu-performance",
+  "page_title": "NLU performance - Cognigy Documentation",
+  "file": "insights/insights__reports__nlu-performance/04-NLU_intents_by_score_range.png",
+  "alt": "Bar chart displaying intent score ranges with minimum, maximum, and average values",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/nlu/NLU_intents_by_score_range.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/nlu-performance",
+  "page_title": "NLU performance - Cognigy Documentation",
+  "file": "insights/insights__reports__nlu-performance/05-NLU_top_intent_scores.png",
+  "alt": "Bar chart ranking intents by their confidence scores",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/nlu/NLU_top_intent_scores.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/nlu-performance",
+  "page_title": "NLU performance - Cognigy Documentation",
+  "file": "insights/insights__reports__nlu-performance/06-NLU_avg_execution_time.png",
+  "alt": "Line chart showing average Flow execution time in milliseconds over a time span",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/nlu/NLU_avg_execution_time.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/overview",
+  "page_title": "Overview - Cognigy Documentation",
+  "file": "insights/insights__reports__overview/01-overview-report.png",
+  "alt": "Overview report displaying key metrics including indicators, bar charts, and line charts",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/overview/overview-report.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/overview",
+  "page_title": "Overview - Cognigy Documentation",
+  "file": "insights/insights__reports__overview/02-sessions_by_channel.png",
+  "alt": "Ring chart showing sessions distributed by channel type",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/overview/sessions_by_channel.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/overview",
+  "page_title": "Overview - Cognigy Documentation",
+  "file": "insights/insights__reports__overview/03-users_by_locale.png",
+  "alt": "Bar chart showing conversation distribution by user locale over time",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/overview/users_by_locale.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/overview",
+  "page_title": "Overview - Cognigy Documentation",
+  "file": "insights/insights__reports__overview/04-goals.png",
+  "alt": "Bar chart ranking tasks by the number of sessions in which they were completed",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/goals.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/overview",
+  "page_title": "Overview - Cognigy Documentation",
+  "file": "insights/insights__reports__overview/05-number_of_inputs.png",
+  "alt": "Bar chart displaying the number of user inputs over a period of time",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/overview/number_of_inputs.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/insights/reports/overview",
+  "page_title": "Overview - Cognigy Documentation",
+  "file": "insights/insights__reports__overview/06-sessions.png",
+  "alt": "Line chart showing the number of sessions over a timescale",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/hVg2mMFTIUMQmuO5/_assets/insights/reports/overview/sessions.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/FAQs",
+  "page_title": "Questions and answers - Cognigy Documentation",
+  "file": "live-agent/live-agent__FAQs/01-LA-link-cognigy.ai-platform.png",
+  "alt": "Link to Cognigy",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA-link-cognigy.ai-platform.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/assistants/agent-copilot",
+  "page_title": "Agent Copilot in Live Agent - Cognigy Documentation",
+  "file": "live-agent/live-agent__assistants__agent-copilot/01-la-agent-assist-flow-example.png",
+  "alt": "Agent assist flow with Lookup nodes and Say nodes for customer inputs",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OHmbALHNjlW-XoMx/_assets/live-agent/la-agent-assist-flow-example.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/assistants/agent-copilot",
+  "page_title": "Agent Copilot in Live Agent - Cognigy Documentation",
+  "file": "live-agent/live-agent__assistants__agent-copilot/02-la-agent-assist-webchat.png",
+  "alt": "Webchat session during a handover to a Live Agent human agent",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OHmbALHNjlW-XoMx/_assets/live-agent/la-agent-assist-webchat.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/assistants/agent-copilot",
+  "page_title": "Agent Copilot in Live Agent - Cognigy Documentation",
+  "file": "live-agent/live-agent__assistants__agent-copilot/03-la-agent-assist-workspace.png",
+  "alt": "Agent Copilot workspace panel on the right side of the conversation chat",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OHmbALHNjlW-XoMx/_assets/live-agent/la-agent-assist-workspace.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/assistants/agent-copilot-bot",
+  "page_title": "Agent Copilot bot - Cognigy Documentation",
+  "file": "live-agent/live-agent__assistants__agent-copilot-bot/01-la_ai_copilot_bot.png",
+  "alt": "Agent Copilot bot overview in Live Agent",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/conversation/la_ai_copilot_bot.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/assistants/agent-copilot-whisper",
+  "page_title": "Agent Copilot Whisper - Cognigy Documentation",
+  "file": "live-agent/live-agent__assistants__agent-copilot-whisper/01-la-agent-assist-flow-example.png",
+  "alt": "Agent assist flow with Lookup nodes and Say nodes for customer inputs",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OHmbALHNjlW-XoMx/_assets/live-agent/la-agent-assist-flow-example.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/assistants/agent-copilot-whisper",
+  "page_title": "Agent Copilot Whisper - Cognigy Documentation",
+  "file": "live-agent/live-agent__assistants__agent-copilot-whisper/02-la-agent-assist-webchat_f.png",
+  "alt": "Webchat session during a handover for testing Agent Copilot Whisper",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OHmbALHNjlW-XoMx/_assets/live-agent/la-agent-assist-webchat_f.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/assistants/agent-copilot-whisper",
+  "page_title": "Agent Copilot Whisper - Cognigy Documentation",
+  "file": "live-agent/live-agent__assistants__agent-copilot-whisper/03-la-agent-assist-agentview_f.png",
+  "alt": "Agent Copilot dropdown menu showing whisper results from the flow",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OHmbALHNjlW-XoMx/_assets/live-agent/la-agent-assist-agentview_f.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/assistants/agent-copilot-whisper",
+  "page_title": "Agent Copilot Whisper - Cognigy Documentation",
+  "file": "live-agent/live-agent__assistants__agent-copilot-whisper/04-la-agent-assist-agentview-forward_f.png",
+  "alt": "Forward Agent Copilot content to the user",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OHmbALHNjlW-XoMx/_assets/live-agent/la-agent-assist-agentview-forward_f.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/assistants/agent-copilot-whisper",
+  "page_title": "Agent Copilot Whisper - Cognigy Documentation",
+  "file": "live-agent/live-agent__assistants__agent-copilot-whisper/05-la-agent-assist-webchat-complete_f.png",
+  "alt": "Webchat showing the forwarded Agent Copilot Whisper response to the end user",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OHmbALHNjlW-XoMx/_assets/live-agent/la-agent-assist-webchat-complete_f.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/conversation/assign-conversations",
+  "page_title": "Conversation assignment - Cognigy Documentation",
+  "file": "live-agent/live-agent__conversation__assign-conversations/01-conversation-actions.png",
+  "alt": "Live Agent conversation actions",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/conversation/conversation-actions.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/conversation/conversation-routing/automatic-mode",
+  "page_title": "Automatic mode - Cognigy Documentation",
+  "file": "live-agent/live-agent__conversation__conversation-routing__automatic-mode/01-round-robin.png",
+  "alt": "Round-robin assignment cycling conversations among three agents",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/conversation/round-robin.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/conversation/overview",
+  "page_title": "Conversations - Cognigy Documentation",
+  "file": "live-agent/live-agent__conversation__overview/01-conversation-panel.png",
+  "alt": "Live Agent conversation panel showing the main chat interface between human agents and end users",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/conversation/conversation-panel.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/conversation/overview",
+  "page_title": "Conversations - Cognigy Documentation",
+  "file": "live-agent/live-agent__conversation__overview/02-conversation-statuses.png",
+  "alt": "Live Agent conversation statuses",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/conversation/conversation-statuses.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/conversation/overview",
+  "page_title": "Conversations - Cognigy Documentation",
+  "file": "live-agent/live-agent__conversation__overview/03-conversation-details.png",
+  "alt": "Live Agent conversation details",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/conversation/conversation-details.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/conversation/send-reply",
+  "page_title": "Send replies - Cognigy Documentation",
+  "file": "live-agent/live-agent__conversation__send-reply/01-reply-section.png",
+  "alt": "Live Agent conversations reply",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/conversation/reply-section.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/conversation/send-reply",
+  "page_title": "Send replies - Cognigy Documentation",
+  "file": "live-agent/live-agent__conversation__send-reply/02-LA-conversation-workflow-27.png",
+  "alt": "Live Agent request file upload Webchat",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA-conversation-workflow-27.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/conversation/send-reply",
+  "page_title": "Send replies - Cognigy Documentation",
+  "file": "live-agent/live-agent__conversation__send-reply/03-LA-conversation-workflow-28.png",
+  "alt": "Live Agent request file upload Webchat completed",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA-conversation-workflow-28.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/conversation/send-reply",
+  "page_title": "Send replies - Cognigy Documentation",
+  "file": "live-agent/live-agent__conversation__send-reply/04-LA-conversation-workflow-29.png",
+  "alt": "Live Agent request file upload completed",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA-conversation-workflow-29.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/conversation/send-reply",
+  "page_title": "Send replies - Cognigy Documentation",
+  "file": "live-agent/live-agent__conversation__send-reply/05-LA-conversation-workflow-14.png",
+  "alt": "Live Agent Canned Responses",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA-conversation-workflow-14.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/conversation/send-reply",
+  "page_title": "Send replies - Cognigy Documentation",
+  "file": "live-agent/live-agent__conversation__send-reply/06-private-message.png",
+  "alt": "Live Agent Private Message",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/conversation/private-message.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/getting-started/live-agent-setup/live-agent-setup-additional-inbox",
+  "page_title": "Add another inbox for your project - Cognigy Documentation",
+  "file": "live-agent/live-agent__getting-started__live-agent-setup__live-agent-setup-additional-inbox/01-LA_Inbox_setup.png",
+  "alt": "Live Agent inbox setup",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/getting-started/LA_Inbox_setup.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/getting-started/live-agent-setup/live-agent-setup-additional-inbox",
+  "page_title": "Add another inbox for your project - Cognigy Documentation",
+  "file": "live-agent/live-agent__getting-started__live-agent-setup__live-agent-setup-additional-inbox/02-LA_Inbox_URL.png",
+  "alt": "Live Agent browser URL showing the account ID and inbox ID",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/getting-started/LA_Inbox_URL.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/getting-started/live-agent-setup/live-agent-setup-additional-inbox",
+  "page_title": "Add another inbox for your project - Cognigy Documentation",
+  "file": "live-agent/live-agent__getting-started__live-agent-setup__live-agent-setup-additional-inbox/03-Flow_handover_node_config.png",
+  "alt": "Cognigy flow editor with a Handover to Human Agent node",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/Flow_handover_node_config.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/getting-started/live-agent-setup/live-agent-setup-handover-endpoint",
+  "page_title": "Set up a Cognigy endpoint for handover - Cognigy Documentation",
+  "file": "live-agent/live-agent__getting-started__live-agent-setup__live-agent-setup-handover-endpoint/01-LA_Inbox_URL.png",
+  "alt": "Live Agent browser URL highlighting the account ID in the inbox settings",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/getting-started/LA_Inbox_URL.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/getting-started/live-agent-setup/live-agent-setup-handover-flow",
+  "page_title": "Set up a Cognigy flow for handover - Cognigy Documentation",
+  "file": "live-agent/live-agent__getting-started__live-agent-setup__live-agent-setup-handover-flow/01-LA-webchat-hi.png",
+  "alt": "Demo Webchat with the initial Hi message sent by the user",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA-webchat-hi.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/getting-started/live-agent-setup/live-agent-setup-handover-flow",
+  "page_title": "Set up a Cognigy flow for handover - Cognigy Documentation",
+  "file": "live-agent/live-agent__getting-started__live-agent-setup__live-agent-setup-handover-flow/02-LA-conversation-example.png",
+  "alt": "Live Agent conversation panel showing the human agent's reply in the Reply to User section",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA-conversation-example.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/getting-started/live-agent-setup/live-agent-setup-handover-flow",
+  "page_title": "Set up a Cognigy flow for handover - Cognigy Documentation",
+  "file": "live-agent/live-agent__getting-started__live-agent-setup__live-agent-setup-handover-flow/03-LA-webchat.png",
+  "alt": "Cognigy Webchat showing the human agent's reply message received from Live Agent",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA-webchat.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/getting-started/live-agent-setup/live-agent-setup-inbox",
+  "page_title": "Set up the inbox for Live Agent - Cognigy Documentation",
+  "file": "live-agent/live-agent__getting-started__live-agent-setup__live-agent-setup-inbox/01-project-wide-live-agent-setting-with-inbox-id.png",
+  "alt": "Live Agent settings showing the inbox ID after inbox creation",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/getting-started/project-wide-live-agent-setting-with-inbox-id.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/getting-started/live-agent-setup/live-agent-setup-inbox",
+  "page_title": "Set up the inbox for Live Agent - Cognigy Documentation",
+  "file": "live-agent/live-agent__getting-started__live-agent-setup__live-agent-setup-inbox/02-project-wide-live-agent-settings-not-configured.png",
+  "alt": "Disabled Create Cognigy Live Agent Inbox button when Live Agent isn't enabled or configured",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/getting-started/project-wide-live-agent-settings-not-configured.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/getting-started/live-agent-setup/live-agent-setup-inbox",
+  "page_title": "Set up the inbox for Live Agent - Cognigy Documentation",
+  "file": "live-agent/live-agent__getting-started__live-agent-setup__live-agent-setup-inbox/03-project-wide-live-agent-setting-no-permissions.png",
+  "alt": "Disabled Create Cognigy Live Agent Inbox button when the user lacks permissions",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/getting-started/project-wide-live-agent-setting-no-permissions.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/overview",
+  "page_title": "About Live Agent - Cognigy Documentation",
+  "file": "live-agent/live-agent__overview/01-LA-overview.png",
+  "alt": "Live Agent overview",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA-overview.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/reports/admin/agents",
+  "page_title": "Agents report - Cognigy Documentation",
+  "file": "live-agent/live-agent__reports__admin__agents/01-LA_Agents_report.png",
+  "alt": "Live Agent agents report",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA_Agents_report.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/reports/admin/conversations",
+  "page_title": "Conversations report - Cognigy Documentation",
+  "file": "live-agent/live-agent__reports__admin__conversations/01-LA_conversations_report.png",
+  "alt": "Live Agent conversations report",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA_conversations_report.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/reports/admin/inboxes",
+  "page_title": "Inboxes report - Cognigy Documentation",
+  "file": "live-agent/live-agent__reports__admin__inboxes/01-LA_Inbox_report.png",
+  "alt": "Live Agent inbox report",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA_Inbox_report.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/reports/admin/labels",
+  "page_title": "Labels report - Cognigy Documentation",
+  "file": "live-agent/live-agent__reports__admin__labels/01-LA_Labels_report.png",
+  "alt": "Live Agent labels report",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA_Labels_report.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/reports/admin/overview",
+  "page_title": "Administrator reports - Cognigy Documentation",
+  "file": "live-agent/live-agent__reports__admin__overview/01-LA_Team_report.png",
+  "alt": "Live Agent team report",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA_Team_report.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/reports/admin/teams",
+  "page_title": "Teams report - Cognigy Documentation",
+  "file": "live-agent/live-agent__reports__admin__teams/01-LA_Team_report.png",
+  "alt": "Live Agent team report",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA_Team_report.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/reports/supervisor-overview",
+  "page_title": "Supervisor overview report - Cognigy Documentation",
+  "file": "live-agent/live-agent__reports__supervisor-overview/01-LA_Supervisor_overview_1.webp",
+  "alt": "Live Agent supervisor overview",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/PafPFfSTNykLdrzW/_assets/live-agent/LA_Supervisor_overview_1.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/reports/supervisor-overview",
+  "page_title": "Supervisor overview report - Cognigy Documentation",
+  "file": "live-agent/live-agent__reports__supervisor-overview/02-LA_Supervisor_overview_2.png",
+  "alt": "Live Agent supervisor overview 2",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA_Supervisor_overview_2.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/settings/account-settings",
+  "page_title": "Account settings - Cognigy Documentation",
+  "file": "live-agent/live-agent__settings__account-settings/01-LA_Inbox_URL.png",
+  "alt": "Live Agent browser URL showing the account ID and inbox ID",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/getting-started/LA_Inbox_URL.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/settings/audit-logs",
+  "page_title": "Audit logs - Cognigy Documentation",
+  "file": "live-agent/live-agent__settings__audit-logs/01-LA-audit-logs-update-inbox-changes.png",
+  "alt": "Audit log change details window showing Before and After sections for an update action",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/LA-audit-logs-update-inbox-changes.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/live-agent/settings/automation-rules",
+  "page_title": "Automation - Cognigy Documentation",
+  "file": "live-agent/live-agent__settings__automation-rules/01-add-automation-rule.png",
+  "alt": "Adding an automation rule with conditions and actions in Live Agent",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/rezpWdJbiRsaPXbT/_assets/live-agent/add-automation-rule.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ops-center/concepts",
+  "page_title": "Key concepts - Cognigy Documentation",
+  "file": "ops-center/ops-center__concepts/01-concepts.webp",
+  "alt": "Ops Center key concepts showing components, metrics, alerts, and errors",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/F4i6CLqBUbTUUzD4/_assets/ops-center/concepts.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ops-center/getting-started",
+  "page_title": "Getting started with AI Ops Center - Cognigy Documentation",
+  "file": "ops-center/ops-center__getting-started/01-messages.png",
+  "alt": "Messages chart showing user input volume per minute with activity spikes",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OHmbALHNjlW-XoMx/_assets/ops-center/messages.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ops-center/getting-started",
+  "page_title": "Getting started with AI Ops Center - Cognigy Documentation",
+  "file": "ops-center/ops-center__getting-started/02-endpoint-traffic.png",
+  "alt": "Endpoint traffic chart showing request volume per Endpoint",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OHmbALHNjlW-XoMx/_assets/ops-center/endpoint-traffic.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ops-center/getting-started",
+  "page_title": "Getting started with AI Ops Center - Cognigy Documentation",
+  "file": "ops-center/ops-center__getting-started/03-message-processing-time.png",
+  "alt": "Message processing time chart showing latency distribution per Endpoint",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OHmbALHNjlW-XoMx/_assets/ops-center/message-processing-time.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ops-center/getting-started",
+  "page_title": "Getting started with AI Ops Center - Cognigy Documentation",
+  "file": "ops-center/ops-center__getting-started/04-flow-execution-time.png",
+  "alt": "Flow execution time chart showing 90th percentile latency",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OHmbALHNjlW-XoMx/_assets/ops-center/flow-execution-time.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ops-center/getting-started",
+  "page_title": "Getting started with AI Ops Center - Cognigy Documentation",
+  "file": "ops-center/ops-center__getting-started/05-nlu-scoring-time.png",
+  "alt": "NLU scoring time chart showing intent recognition latency distribution",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OHmbALHNjlW-XoMx/_assets/ops-center/nlu-scoring-time.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/ops-center/monitor/alerts",
+  "page_title": "Alerts - Cognigy Documentation",
+  "file": "ops-center/ops-center__monitor__alerts/01-alerts.webp",
+  "alt": "Ops Center Alerts page showing available alert configurations",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/9_EW9gw7Iyyz1tsN/_assets/ops-center/alerts.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ops-center/monitor/errors",
+  "page_title": "Errors - Cognigy Documentation",
+  "file": "ops-center/ops-center__monitor__errors/01-errors.webp",
+  "alt": "Ops Center Errors page with error details and navigation to resources",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/sOTg7kgmzehgAeKf/_assets/ops-center/errors.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/ops-center/monitor/metrics/overview",
+  "page_title": "Overview - Cognigy Documentation",
+  "file": "ops-center/ops-center__monitor__metrics__overview/01-overview.webp",
+  "alt": "Ops Center Overview dashboard showing system-wide performance and health status",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/M6DM85nxV6XRlLLD/_assets/ops-center/overview.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/cognigy-ai/build-klara-customer-service-agent",
+  "page_title": "Build Klara, a customer service agent - Cognigy Documentation",
+  "file": "tutorials/tutorials__cognigy-ai__build-klara-customer-service-agent/01-new-project-dialog.webp",
+  "alt": "The New Project dialog with the project name Klara Tutorial and the buttons Start empty and Create with AI Assistant.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gfylMNTnKYB2knxQ/_assets/tutorials/klara/new-project-dialog.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/cognigy-ai/build-klara-customer-service-agent",
+  "page_title": "Build Klara, a customer service agent - Cognigy Documentation",
+  "file": "tutorials/tutorials__cognigy-ai__build-klara-customer-service-agent/02-create-agent-form.webp",
+  "alt": "The Create new agent page with the name Klara, the role, the instructions, and the brand persona ACME Express.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gfylMNTnKYB2knxQ/_assets/tutorials/klara/create-agent-form.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/cognigy-ai/build-klara-customer-service-agent",
+  "page_title": "Build Klara, a customer service agent - Cognigy Documentation",
+  "file": "tutorials/tutorials__cognigy-ai__build-klara-customer-service-agent/03-tool-flow.webp",
+  "alt": "The tool flow with a Start node, a Code node, a Tool Result node that returns context.spAnswer, and an End node.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gfylMNTnKYB2knxQ/_assets/tutorials/klara/tool-flow.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/cognigy-ai/build-klara-customer-service-agent",
+  "page_title": "Build Klara, a customer service agent - Cognigy Documentation",
+  "file": "tutorials/tutorials__cognigy-ai__build-klara-customer-service-agent/04-find-service-points-tool.webp",
+  "alt": "The Edit tool page for Find Service Points with the description, the selected flow, and the waybill parameter.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gfylMNTnKYB2knxQ/_assets/tutorials/klara/find-service-points-tool.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/cognigy-ai/build-klara-customer-service-agent",
+  "page_title": "Build Klara, a customer service agent - Cognigy Documentation",
+  "file": "tutorials/tutorials__cognigy-ai__build-klara-customer-service-agent/05-service-point-redirect-skill.webp",
+  "alt": "The Edit skill page for service-point-redirect with its description, its steps and rules, and the two attached tools.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gfylMNTnKYB2knxQ/_assets/tutorials/klara/service-point-redirect-skill.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/cognigy-ai/build-klara-customer-service-agent",
+  "page_title": "Build Klara, a customer service agent - Cognigy Documentation",
+  "file": "tutorials/tutorials__cognigy-ai__build-klara-customer-service-agent/06-guardrails.webp",
+  "alt": "The Guardrails configuration page with four safety instructions turned on and No profile fields selected for the contact profile information.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/gfylMNTnKYB2knxQ/_assets/tutorials/klara/guardrails.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/cognigy-ai/hand-over-between-agent-and-flow",
+  "page_title": "Hand over between an agent and a flow - Cognigy Documentation",
+  "file": "tutorials/tutorials__cognigy-ai__hand-over-between-agent-and-flow/01-question-node.webp",
+  "alt": "The Edit Node panel of the Question node with the question type Text and the text asking for the delivery date.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/tvEyAmoy-BtfQlt_/_assets/tutorials/bidirectional-handover/question-node.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/cognigy-ai/hand-over-between-agent-and-flow",
+  "page_title": "Hand over between an agent and a flow - Cognigy Documentation",
+  "file": "tutorials/tutorials__cognigy-ai__hand-over-between-agent-and-flow/02-say-node.webp",
+  "alt": "The Edit Node panel of the Say node with the confirmation text that includes the input.result token.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/tvEyAmoy-BtfQlt_/_assets/tutorials/bidirectional-handover/say-node.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/cognigy-ai/hand-over-between-agent-and-flow",
+  "page_title": "Hand over between an agent and a flow - Cognigy Documentation",
+  "file": "tutorials/tutorials__cognigy-ai__hand-over-between-agent-and-flow/03-route-to-agent-node.webp",
+  "alt": "The flow Reschedule Delivery with the nodes Question, Say, and Route to Agent, and the Edit Node panel with Klara selected and the opening instruction filled in.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/tvEyAmoy-BtfQlt_/_assets/tutorials/bidirectional-handover/route-to-agent-node.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/cognigy-ai/hand-over-between-agent-and-flow",
+  "page_title": "Hand over between an agent and a flow - Cognigy Documentation",
+  "file": "tutorials/tutorials__cognigy-ai__hand-over-between-agent-and-flow/04-route-to-flow-tool.webp",
+  "alt": "The Edit tool page for the Route to Flow tool with the flow Reschedule Delivery selected, the handoff message set to AI filled, the flow start message, and the history mode None.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/tvEyAmoy-BtfQlt_/_assets/tutorials/bidirectional-handover/route-to-flow-tool.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/cognigy-ai/redact-data-with-a-pre-turn-flow",
+  "page_title": "Redact personal data with a pre-turn flow - Cognigy Documentation",
+  "file": "tutorials/tutorials__cognigy-ai__redact-data-with-a-pre-turn-flow/01-hooks-pre-turn-flow.webp",
+  "alt": "The Hooks section on the Advanced tab with the Pre-Turn Flow selector set to Klara pre-Turn Flow and the Open Flow button.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/E7J_TZl63DS6FFRh/_assets/tutorials/pre-turn-flow/hooks-pre-turn-flow.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/cognigy-ai/redact-data-with-a-pre-turn-flow",
+  "page_title": "Redact personal data with a pre-turn flow - Cognigy Documentation",
+  "file": "tutorials/tutorials__cognigy-ai__redact-data-with-a-pre-turn-flow/02-continue-to-agent-node.webp",
+  "alt": "The Edit Node panel of the Continue to AI Agent node with the text context.redactedText, the data setting Forward current input data, and an empty turn context.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/E7J_TZl63DS6FFRh/_assets/tutorials/pre-turn-flow/continue-to-agent-node.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/cognigy-ai/redact-data-with-a-pre-turn-flow",
+  "page_title": "Redact personal data with a pre-turn flow - Cognigy Documentation",
+  "file": "tutorials/tutorials__cognigy-ai__redact-data-with-a-pre-turn-flow/03-pre-turn-flow-chart.webp",
+  "alt": "The pre-turn flow with the nodes Start, Code, Continue to AI Agent with the text context.redactedText, and End.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/E7J_TZl63DS6FFRh/_assets/tutorials/pre-turn-flow/pre-turn-flow-chart.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/cognigy-ai/redact-data-with-a-pre-turn-flow",
+  "page_title": "Redact personal data with a pre-turn flow - Cognigy Documentation",
+  "file": "tutorials/tutorials__cognigy-ai__redact-data-with-a-pre-turn-flow/04-test-redaction.webp",
+  "alt": "The Interaction Panel with Klara. The customer message contains an email address and asks which address was given, and Klara answers with the email address [EMAIL].",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/E7J_TZl63DS6FFRh/_assets/tutorials/pre-turn-flow/test-redaction.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/cognigy-ai/redact-data-with-a-pre-turn-flow",
+  "page_title": "Redact personal data with a pre-turn flow - Cognigy Documentation",
+  "file": "tutorials/tutorials__cognigy-ai__redact-data-with-a-pre-turn-flow/05-trace-pre-turn-flow.webp",
+  "alt": "The Pre-Turn Flow span in the full tracing view with the original text containing the email address and the final text containing the placeholder [EMAIL].",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/E7J_TZl63DS6FFRh/_assets/tutorials/pre-turn-flow/trace-pre-turn-flow.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/voice-gateway/customize-greeting-and-barge-in",
+  "page_title": "Customize the greeting and barge-in of a voice agent - Cognigy Documentation",
+  "file": "tutorials/tutorials__voice-gateway__customize-greeting-and-barge-in/01-greeting.webp",
+  "alt": "The Greeting section of the voice studio with User defined selected and the greeting text.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/E7J_TZl63DS6FFRh/_assets/tutorials/voice-studio/greeting.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/voice-gateway/customize-greeting-and-barge-in",
+  "page_title": "Customize the greeting and barge-in of a voice agent - Cognigy Documentation",
+  "file": "tutorials/tutorials__voice-gateway__customize-greeting-and-barge-in/02-barge-in.webp",
+  "alt": "The Interruptions list in the voice studio with the options Natural, Deliberate, and Never.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/E7J_TZl63DS6FFRh/_assets/tutorials/voice-studio/barge-in.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/voice-gateway/getting-started-with-voice-agents",
+  "page_title": "Getting started with voice agents - Cognigy Documentation",
+  "file": "tutorials/tutorials__voice-gateway__getting-started-with-voice-agents/01-create-agent-form.webp",
+  "alt": "The Create new agent page with the name, role, and instructions filled in.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/E7J_TZl63DS6FFRh/_assets/tutorials/voice-agents/create-agent-form.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/voice-gateway/getting-started-with-voice-agents",
+  "page_title": "Getting started with voice agents - Cognigy Documentation",
+  "file": "tutorials/tutorials__voice-gateway__getting-started-with-voice-agents/02-test-panel-voice-call.webp",
+  "alt": "The test panel with Voice selected and the Start a call button below the agent avatar.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/E7J_TZl63DS6FFRh/_assets/tutorials/voice-agents/test-panel-voice-call.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/voice-gateway/switch-a-voice-agent-to-speech-to-speech",
+  "page_title": "Switch a voice agent to speech to speech - Cognigy Documentation",
+  "file": "tutorials/tutorials__voice-gateway__switch-a-voice-agent-to-speech-to-speech/01-speech-to-speech-settings.webp",
+  "alt": "Speech to speech settings with the voice model GPT Live, the delegation model, the voice Marin, and the Voice prompt card.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/E7J_TZl63DS6FFRh/_assets/tutorials/speech-to-speech/speech-to-speech-settings.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/voice-gateway/switch-a-voice-agent-to-speech-to-speech",
+  "page_title": "Switch a voice agent to speech to speech - Cognigy Documentation",
+  "file": "tutorials/tutorials__voice-gateway__switch-a-voice-agent-to-speech-to-speech/02-voice-prompt.webp",
+  "alt": "The Voice prompt page with the Edit and Preview switch, the Prompt outline, and the prompt template that starts with the agent name variable.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/E7J_TZl63DS6FFRh/_assets/tutorials/speech-to-speech/voice-prompt.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/tutorials/voice-gateway/switch-a-voice-agent-to-speech-to-speech",
+  "page_title": "Switch a voice agent to speech to speech - Cognigy Documentation",
+  "file": "tutorials/tutorials__voice-gateway__switch-a-voice-agent-to-speech-to-speech/03-test-panel-voice-call.webp",
+  "alt": "The interaction panel with Voice selected and the Start a call button below the agent avatar of Nelly Voice.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/E7J_TZl63DS6FFRh/_assets/tutorials/speech-to-speech/test-panel-voice-call.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/getting-started",
+  "page_title": "Getting started with Webchat - Cognigy Documentation",
+  "file": "webchat/webchat__getting-started/01-home-screen.webp",
+  "alt": "Webchat home screen with welcome text and conversation starters",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/wDeXBO_IYd6hxuOW/_assets/webchat/getting-started/home-screen.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/getting-started",
+  "page_title": "Getting started with Webchat - Cognigy Documentation",
+  "file": "webchat/webchat__getting-started/02-agent-reply.webp",
+  "alt": "Agent reply with location details and a gallery card",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/wDeXBO_IYd6hxuOW/_assets/webchat/getting-started/agent-reply.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/getting-started",
+  "page_title": "Getting started with Webchat - Cognigy Documentation",
+  "file": "webchat/webchat__getting-started/03-feedback-sent.webp",
+  "alt": "Conversation rating form with thumbs up selected and feedback message",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/wDeXBO_IYd6hxuOW/_assets/webchat/getting-started/feedback-sent.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/getting-started",
+  "page_title": "Getting started with Webchat - Cognigy Documentation",
+  "file": "webchat/webchat__getting-started/04-feedback-confirmed.webp",
+  "alt": "Confirmation banner after successfully submitting feedback",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/wDeXBO_IYd6hxuOW/_assets/webchat/getting-started/feedback-confirmed.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/overview",
+  "page_title": "Cognigy Webchat - Cognigy Documentation",
+  "file": "webchat/webchat__overview/01-cognigy-webchat-v3.png",
+  "alt": "Cognigy Webchat v3 chat interface embedded on a website",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/OHmbALHNjlW-XoMx/_assets/webchat/cognigy-webchat-v3.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/accessibility-conformance",
+  "page_title": "Webchat: Accessibility Conformance Report - Cognigy Documentation",
+  "file": "webchat/webchat__v3__accessibility-conformance/01-a11y-rating-comment-field.png",
+  "alt": "The Chat options screen in Webchat with the heading 'Please rate your chat experience', thumbs up and thumbs down buttons, a comment field showing the placeholder 'Type something here...', and a disabled Send feedback button.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/2Llq_g3R9ITszmN7/_assets/webchat/v3/a11y-rating-comment-field.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/accessibility-features",
+  "page_title": "Webchat: built-in accessibility features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__accessibility-features/01-a11y-keyboard-focus.png",
+  "alt": "An agent message in Webchat reading 'How would you like to receive your order?' with two Quick Reply buttons, 'Home delivery' and 'Pick up in store'. The second button has a visible blue focus ring.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/2Llq_g3R9ITszmN7/_assets/webchat/v3/a11y-keyboard-focus.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/accessibility-media",
+  "page_title": "Webchat: accessible audio and video - Cognigy Documentation",
+  "file": "webchat/webchat__v3__accessibility-media/01-a11y-audio-more-options.png",
+  "alt": "An audio message in Webchat with a play button, a progress slider showing 0:04, a volume slider, and an open More options menu listing 'Download transcript' and 'Playback speed'.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/2Llq_g3R9ITszmN7/_assets/webchat/v3/a11y-audio-more-options.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/accessibility-media",
+  "page_title": "Webchat: accessible audio and video - Cognigy Documentation",
+  "file": "webchat/webchat__v3__accessibility-media/02-video-captions.png",
+  "alt": "Video output type settings with alternative text and captions URL fields",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/video-captions.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/accessibility-messages",
+  "page_title": "Webchat: accessible messages - Cognigy Documentation",
+  "file": "webchat/webchat__v3__accessibility-messages/01-image-alt-text.png",
+  "alt": "Example alt text configured for an image output",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/image-alt-text.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/accessibility-messages",
+  "page_title": "Webchat: accessible messages - Cognigy Documentation",
+  "file": "webchat/webchat__v3__accessibility-messages/02-adaptive-card-labels.png",
+  "alt": "Adaptive card with labeled form fields and heading hierarchy",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/adaptive-card-labels.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/accessibility-settings",
+  "page_title": "Webchat: accessibility settings - Cognigy Documentation",
+  "file": "webchat/webchat__v3__accessibility-settings/01-a11y-launcher-pause-button.png",
+  "alt": "The round blue Webchat launcher button with a chat bubble icon. A small white circular pause button overlaps its lower right edge.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/2Llq_g3R9ITszmN7/_assets/webchat/v3/a11y-launcher-pause-button.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/accessibility-testing",
+  "page_title": "Webchat: test accessibility - Cognigy Documentation",
+  "file": "webchat/webchat__v3__accessibility-testing/01-color-contrast.png",
+  "alt": "Chrome DevTools color picker showing contrast ratio check results",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/color-contrast.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/01-home-page.png",
+  "alt": "Webchat v3 home screen with welcome text and background",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/home-page.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/02-conversation-starters.png",
+  "alt": "Predefined conversation starter buttons on the home screen",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/conversation-starters.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/03-previous-conversations.png",
+  "alt": "Previous conversations list accessible from the home screen",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/previous-conversations.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/04-teaser-message.png",
+  "alt": "Teaser message displayed beside the Webchat button",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/teaser-message.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/05-chat-options.png",
+  "alt": "Chat options panel with quick replies, rating, and text-to-speech",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/chat-options.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/06-privacy-notice.png",
+  "alt": "Privacy notice consent prompt before starting a chat",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/privacy-notice.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/07-quick-replies.png",
+  "alt": "Quick reply buttons displayed below a chat message",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/quick-replies.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/08-adaptive-card.png",
+  "alt": "Adaptive card form collecting user information in the chat",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/adaptive-card.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/09-gallery.png",
+  "alt": "Gallery carousel with cards containing titles, subtitles, and buttons",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/gallery.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/10-list.png",
+  "alt": "List output showing multiple selectable options in the chat",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/list.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/11-audio.png",
+  "alt": "Audio player embedded in a chat message",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/audio.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/12-image.png",
+  "alt": "Image file displayed inline within a chat message",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/image.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/13-video.png",
+  "alt": "Video player embedded in a chat message",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/video.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/14-text-with-buttons.png",
+  "alt": "Text message with navigation buttons in the chat",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/text-with-buttons.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/15-persistent-menu.png",
+  "alt": "Persistent menu with quick action options on the chat screen",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/persistent-menu.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/16-minimize-and-close-window.png",
+  "alt": "Minimize and close buttons in the chat window header",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/minimize-and-close-window.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/17-attachment.png",
+  "alt": "Attachment upload option in the chat input bar",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/attachment.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/18-date-picker.png",
+  "alt": "Interactive date picker overlay for selecting a date",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/date-picker.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/19-xApp-overlay.png",
+  "alt": "xApp page rendered as an overlay within the Webchat window",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/xApp-overlay.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/features",
+  "page_title": "Webchat v3: key features - Cognigy Documentation",
+  "file": "webchat/webchat__v3__features/20-rtl-support.png",
+  "alt": "Webchat v3 interface with right-to-left language layout",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/rtl-support.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/webchat/v3/overview",
+  "page_title": "Webchat v3 - Cognigy Documentation",
+  "file": "webchat/webchat__v3__overview/01-webchat-v3-home-and-chat-screens.png",
+  "alt": "Webchat v3 home screen and chat screen side by side",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/webchat/v3/webchat-v3-home-and-chat-screens.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/xApps/architecture",
+  "page_title": "xApp architecture - Cognigy Documentation",
+  "file": "xApps/xApps__architecture/01-architecture.png",
+  "alt": "xApp architecture showing shell page loading assets and WebSocket connections to backend services",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/xApps/architecture.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/xApps/overview",
+  "page_title": "About xApps - Cognigy Documentation",
+  "file": "xApps/xApps__overview/01-success-screen.png",
+  "alt": "xApp success screen displayed when a page launches successfully",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/xApps/success-screen.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/xApps/overview",
+  "page_title": "About xApps - Cognigy Documentation",
+  "file": "xApps/xApps__overview/02-error-screen.png",
+  "alt": "xApp error screen displayed when a page fails to launch",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/xApps/error-screen.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/xApps/overview",
+  "page_title": "About xApps - Cognigy Documentation",
+  "file": "xApps/xApps__overview/03-intermediate-screen.png",
+  "alt": "Default intermediate screen shown while no xApp page is configured",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/xApps/intermediate-screen.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/xApps/overview",
+  "page_title": "About xApps - Cognigy Documentation",
+  "file": "xApps/xApps__overview/04-connection-screen.png",
+  "alt": "Connection screen shown while re-establishing the backend connection",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/xApps/connection-screen.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/xApps/overview",
+  "page_title": "About xApps - Cognigy Documentation",
+  "file": "xApps/xApps__overview/05-end-session-screen.webp",
+  "alt": "Session ended screen shown when the xApp session ends, for example, when the channel connection is closed.",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/F_nEN5ovB1-F2m8g/_assets/xApps/end-session-screen.webp"
+ },
+ {
+  "page": "https://docs.cognigy.com/xApps/overview",
+  "page_title": "About xApps - Cognigy Documentation",
+  "file": "xApps/xApps__overview/06-pin-screen.png",
+  "alt": "PIN entry screen prompting the user to access the xApp session",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/xApps/pin-screen.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/xApps/use-cases",
+  "page_title": "xApp use cases - Cognigy Documentation",
+  "file": "xApps/xApps__use-cases/01-boarding-pass.png",
+  "alt": "Boarding pass with an option to add it to a digital wallet",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/ro36lDWu-iFO3b_v/_assets/xApps/use-cases/boarding-pass.png"
+ },
+ {
+  "page": "https://docs.cognigy.com/xApps/use-cases",
+  "page_title": "xApp use cases - Cognigy Documentation",
+  "file": "xApps/xApps__use-cases/02-signature-pad.png",
+  "alt": "Digital signature pad for electronically signing documents",
+  "width": 0,
+  "src": "https://mintcdn.com/cognigy-15abf2ba/_YfPDbmXz8tIhxFh/_assets/xApps/use-cases/signature-pad.png"
+ }
+]

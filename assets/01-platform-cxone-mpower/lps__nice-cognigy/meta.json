@@ -1,0 +1,81 @@
+{
+ "category": "01-platform-cxone-mpower",
+ "url": "https://www.nice.com/lps/nice-cognigy",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-products.png",
+  "sections/03-success-stories.png",
+  "sections/04-two-column-section.png",
+  "sections/05-two-column-section.png",
+  "sections/06-two-column-section.png",
+  "sections/07-two-column-section.png",
+  "sections/08-cta-section.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "NiCE Cognigy | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-NiCE-Cognigy-bg.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/NiCE-Cognigy-bg.png"
+  },
+  {
+   "file": "site-images/02-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F09%2FNiCE-x-Cognigy-1200x628-latest.gif&w=1920&q=80"
+  },
+  {
+   "file": "site-images/03-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F08%2FNiCE-Cognigy-Market-leadership.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/04-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F08%2FNiCE-Cognigy-Proven-at-scale.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/05-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F08%2FNiCE-Cognigy-Visionary-innovaton.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/06-Agentic-AI-Thumbnail.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/Agentic-AI-Thumbnail.png"
+  },
+  {
+   "file": "site-images/07-success-toyota-card-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/success-toyota-card-bg.webp"
+  },
+  {
+   "file": "site-images/08-success-toyota-card-bg-mobile.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/success-toyota-card-bg-mobile.webp"
+  },
+  {
+   "file": "site-images/09-success-stories-henkel-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/success-stories-henkel-desktop.jpg"
+  },
+  {
+   "file": "site-images/10-success-stories-henkel-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/success-stories-henkel-mobile.jpg"
+  },
+  {
+   "file": "site-images/11-success-stories-essent-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/success-stories-essent-desktop.jpg"
+  },
+  {
+   "file": "site-images/12-success-stories-essent-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/success-stories-essent-mobile.jpg"
+  },
+  {
+   "file": "site-images/13-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F08%2FNiCE-Cognigy-Resource-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/14-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F08%2FNiCE-Cognigy-Resource-2-v2.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/15-cta-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/cta-bg.webp"
+  }
+ ]
+}

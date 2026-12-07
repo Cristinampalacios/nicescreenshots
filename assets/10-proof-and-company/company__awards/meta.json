@@ -1,0 +1,52 @@
+{
+ "category": "10-proof-and-company",
+ "url": "https://www.nice.com/company/awards",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-featured-awards.png",
+  "sections/03-awards-list.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Awards & Recognition | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-cloud-and-ccaas-agility-flexibility-and-performance-in-the-s",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/cloud-and-ccaas-agility-flexibility-and-performance-in-the-service-of-cx-desktop.jpg"
+  },
+  {
+   "file": "site-images/05-cloud-and-ccaas-agility-flexibility-and-performance-in-the-s",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/cloud-and-ccaas-agility-flexibility-and-performance-in-the-service-of-cx-tablet.jpg"
+  },
+  {
+   "file": "site-images/06-cloud-and-ccaas-agility-flexibility-and-performance-in-the-s",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/cloud-and-ccaas-agility-flexibility-and-performance-in-the-service-of-cx-mobile.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fherizon-awards-png.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F10%2FCUSTOMER_Conversational_AI_Excellence_26.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F10%2FCRMAwards26_CCIA_1080x1080.png&w=1920&q=80"
+  }
+ ]
+}

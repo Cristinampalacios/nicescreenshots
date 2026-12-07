@@ -1,0 +1,81 @@
+{
+ "category": "08-solutions-by-outcome",
+ "url": "https://www.nice.com/solutions/boost-customer-loyalty",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-features.png",
+  "sections/04-success-stories.png",
+  "sections/05-button-links.png",
+  "sections/06-related-resources.png",
+  "sections/07-cta-section.png",
+  "sections/08-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Customer Loyalty Solutions | NiCE CXone",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-IDC-ASEAN-CIO-LP-Desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/IDC-ASEAN-CIO-LP-Desktop.jpg"
+  },
+  {
+   "file": "site-images/05-IDC-ASEAN-CIO-LP-Tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/IDC-ASEAN-CIO-LP-Tablet.jpg"
+  },
+  {
+   "file": "site-images/06-IDC-ASEAN-CIO-LP-Mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/IDC-ASEAN-CIO-LP-Mobile.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fboost-customer-loyalty-foreground.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fboost-customer-loyalty-product-benefits-thumbnail_v2.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-tbaytel-leverages-cxone-to-capture-customer-feedback-custome",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/tbaytel-leverages-cxone-to-capture-customer-feedback-customer-stories-desktop.jpg"
+  },
+  {
+   "file": "site-images/10-tbaytel-leverages-cxone-to-capture-customer-feedback-custome",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/tbaytel-leverages-cxone-to-capture-customer-feedback-customer-stories-mobile.jpg"
+  },
+  {
+   "file": "site-images/11-bose-dials-in-to-superior-customer-experience-customer-stori",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/bose-dials-in-to-superior-customer-experience-customer-stories-desktop.jpg"
+  },
+  {
+   "file": "site-images/12-bose-dials-in-to-superior-customer-experience-customer-stori",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/bose-dials-in-to-superior-customer-experience-customer-stories-mobile.jpg"
+  },
+  {
+   "file": "site-images/13-Fifth-Third-thumbnail.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Fifth-Third-thumbnail.jpg"
+  },
+  {
+   "file": "site-images/14-Fifth-Third-thumbnai_mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Fifth-Third-thumbnai_mobile.jpg"
+  },
+  {
+   "file": "site-images/15-ai-agents-for-sales-and-marketing-background-image-tablet.jp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/ai-agents-for-sales-and-marketing-background-image-tablet.jpg"
+  }
+ ]
+}

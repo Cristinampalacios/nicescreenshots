@@ -1,0 +1,125 @@
+{
+ "category": "03-copilot-and-agent-assist",
+ "url": "https://www.nice.com/products/copilot-for-agents",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-tabs-vertical.png",
+  "sections/04-two-column-section.png",
+  "sections/05-success-stories.png",
+  "sections/06-related-resources.png",
+  "sections/07-cta-section.png",
+  "sections/08-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "AI Customer Service Copilot for Agents | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-copilot-for-agents-bg-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/copilot-for-agents-bg-desktop.jpg"
+  },
+  {
+   "file": "site-images/05-copilot-for-agents-bg-tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/copilot-for-agents-bg-tablet.jpg"
+  },
+  {
+   "file": "site-images/06-copilot-for-agents-bg-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/copilot-for-agents-bg-mobile.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fcopilot-for-agents-benefits-demo-tour-new.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Copilot-for-Agents-V2-1000X682_Next-best-statements.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Copilot-for-Agents-V2-1000X682_Contextual-knowledge.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F08%2FNICE-Product-page-Images_Copilot-for-Agents-V2-1000X682_Workflow-Automation.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Copilot-for-Agents-V2-1000X682_Final-Summary.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Copilot-for-Agents-V2-1000X682_Real-time-transfer-summary.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F08%2FNICE-Product-page-Images_Copilot-for-Agents-V2-1000X682_Full-interaction-context.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/14-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F08%2FNICE-Product-page-Images_Sabra-1000X682_One-stop-shop.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/15-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fpixel_placeholder_long.png&w=3840&q=80"
+  },
+  {
+   "file": "site-images/16-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fcopilot-for-agents-products-add-on-2_v2.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/17-Carnival-UK-1060x592-Case-Study.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/Carnival-UK-1060x592-Case-Study.jpg"
+  },
+  {
+   "file": "site-images/18-CARNIVAL-UK-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/CARNIVAL-UK-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/19-Bamboo-Insurance-1060x592-Case-Study.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Bamboo-Insurance-1060x592-Case-Study.jpg"
+  },
+  {
+   "file": "site-images/20-BAMBOO-INSURANCE-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/BAMBOO-INSURANCE-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/21-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fimage1_40ab0b.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/22-case-study-hyatt-customer-stories-image-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/case-study-hyatt-customer-stories-image-desktop.jpg"
+  },
+  {
+   "file": "site-images/23-case-study-hyatt-customer-stories-image-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/case-study-hyatt-customer-stories-image-mobile.jpg"
+  },
+  {
+   "file": "site-images/24-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-wfm-resources-2-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/25-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-resources-IO-3-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/26-cta-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/cta-bg.webp"
+  }
+ ]
+}

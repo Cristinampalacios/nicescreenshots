@@ -1,0 +1,112 @@
+{
+ "category": "01-platform-cxone-mpower",
+ "url": "https://www.nice.com/platform/ai-for-cx",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-two-column-section.png",
+  "sections/04-features.png",
+  "sections/05-two-column-section.png",
+  "sections/06-tiles.png",
+  "sections/07-two-column-section.png",
+  "sections/08-success-stories.png",
+  "sections/09-related-resources.png",
+  "sections/10-cta-section.png",
+  "sections/11-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Enterprise CX AI Platform | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-ai-for-cx-bg-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/ai-for-cx-bg-desktop.jpg"
+  },
+  {
+   "file": "site-images/05-ai-for-cx-bg-tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/ai-for-cx-bg-tablet.jpg"
+  },
+  {
+   "file": "site-images/06-ai-for-cx-bg-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/ai-for-cx-bg-mobile.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F03%2FNiCE-CXone-Marketecture-for-AI-for-CX_white.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fsmart-ai-product-benefits-thumbnail_v2.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F10%2FAI-Studio-thumbnail_v2.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fsuccess-toyota-card-tile.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fcardinal-background-image-tablet_v2.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fai-first-cx-tour-2026-tablet-banner.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fcardinal-background-image-tablet.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/14-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F03%2Ftwo-column-ai-calculator.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/15-public-storage-built-the-platform-first-so-the-ai-could-land",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/public-storage-built-the-platform-first-so-the-ai-could-land-on-solid-ground-related-resource-esktop.jpg"
+  },
+  {
+   "file": "site-images/16-public-storage-built-the-platform-first-so-the-ai-could-land",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/public-storage-built-the-platform-first-so-the-ai-could-land-on-solid-ground-related-resource-mobile.jpg"
+  },
+  {
+   "file": "site-images/17-Case_Study_Home.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/08/Case_Study_Home.jpg"
+  },
+  {
+   "file": "site-images/18-home.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/08/home.jpg"
+  },
+  {
+   "file": "site-images/19-from-spreadsheets-to-ai-driven-analysis-automation-StockImag",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/from-spreadsheets-to-ai-driven-analysis-automation-StockImage.png"
+  },
+  {
+   "file": "site-images/20-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-resources-IO-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/21-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-interaction-analytics-resources-1-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/22-cardinal-background-image-tablet_v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/cardinal-background-image-tablet_v2.jpg"
+  }
+ ]
+}

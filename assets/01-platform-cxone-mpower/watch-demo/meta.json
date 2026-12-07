@@ -1,0 +1,53 @@
+{
+ "category": "01-platform-cxone-mpower",
+ "url": "https://www.nice.com/watch-demo",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-custom-tour-hero.png",
+  "sections/02-related-resources.png",
+  "sections/03-related-resources.png",
+  "sections/04-testimonials-slider-nova.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Watch demo | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fnice-cxone-platform-demo-videos-unlock-access.png&w=1080&q=80"
+  },
+  {
+   "file": "site-images/05-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F06%2FOne-platform-to-run-AI-across-enterprise-CX-thumbnail.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/06-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F05%2FCopilot-for-Agents.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F05%2FSupervisor-thank-you-image-thumbnail_v2.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F05%2FOutbound-Engagement-thank-you-image-thumbnail_v2.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F05%2FAgentic-Analytics-thank-you-image-thumbnail.png&w=1920&q=80"
+  }
+ ]
+}

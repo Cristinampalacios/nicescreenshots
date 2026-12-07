@@ -1,0 +1,118 @@
+{
+ "category": "04-workforce-engagement-and-quality",
+ "url": "https://www.nice.com/products/quality-management",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-features.png",
+  "sections/04-tabs-vertical.png",
+  "sections/05-video-section-nova.png",
+  "sections/06-success-stories.png",
+  "sections/07-related-resources.png",
+  "sections/08-cta-section.png",
+  "sections/09-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "AI CX Quality Management | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-quality-management-background-banner-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/quality-management-background-banner-desktop.jpg"
+  },
+  {
+   "file": "site-images/05-quality-management-background-banner-tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/quality-management-background-banner-tablet.jpg"
+  },
+  {
+   "file": "site-images/06-quality-management-background-banner-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/quality-management-background-banner-mobile.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fquality-management-background-banner-desktop_v3.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F10%2FQuality-Management-thumbnail_v2.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fquality-management-dropdown-1.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fquality-management-dropdown-2.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fquality-management-dropdown-3.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fquality-management-dropdown-4.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-nice-quality-management-video_thumbnail.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/01/nice-quality-management-video_thumbnail.png"
+  },
+  {
+   "file": "site-images/14-chcp-quality-management-evaluation-summary-case-study-thumbn",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/chcp-quality-management-evaluation-summary-case-study-thumbnail-desktop.jpg"
+  },
+  {
+   "file": "site-images/15-chcp-quality-management-evaluation-summary-case-study-thumbn",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/chcp-quality-management-evaluation-summary-case-study-thumbnail-mobile.jpg"
+  },
+  {
+   "file": "site-images/16-Red-Mountain-Weight-Loss-1060x592-Case-Study.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Red-Mountain-Weight-Loss-1060x592-Case-Study.jpg"
+  },
+  {
+   "file": "site-images/17-Red-Mountain-Weight-Loss-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Red-Mountain-Weight-Loss-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/18-Maps-Credit-Union-1060x592-Case-Study.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Maps-Credit-Union-1060x592-Case-Study.jpg"
+  },
+  {
+   "file": "site-images/19-MAPS-CREDIT-UNION-600x1120-3.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/MAPS-CREDIT-UNION-600x1120-3.jpg"
+  },
+  {
+   "file": "site-images/20-Teleperformance-1060x592-Case-Study.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Teleperformance-1060x592-Case-Study.jpg"
+  },
+  {
+   "file": "site-images/21-Teleperformance-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Teleperformance-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/22-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FTeleperformance-1060x592-Case-Study.jpg&w=3840&q=80"
+  },
+  {
+   "file": "site-images/23-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2Fnice-quality-management-resources-1-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/24-ai-agents-for-sales-and-marketing-background-image-tablet.jp",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/ai-agents-for-sales-and-marketing-background-image-tablet.jpg"
+  }
+ ]
+}

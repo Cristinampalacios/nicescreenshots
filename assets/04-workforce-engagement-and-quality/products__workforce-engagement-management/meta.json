@@ -1,0 +1,140 @@
+{
+ "category": "04-workforce-engagement-and-quality",
+ "url": "https://www.nice.com/products/workforce-engagement-management",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-sticky-platform.png",
+  "sections/03-video-section-nova.png",
+  "sections/04-success-stories.png",
+  "sections/05-related-resources.png",
+  "sections/06-cta-section.png",
+  "sections/07-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "AI Workforce Engagement Management Software | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-workforce-engagement-management-bg-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/workforce-engagement-management-bg-desktop.jpg"
+  },
+  {
+   "file": "site-images/05-workforce-engagement-management-bg-tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/workforce-engagement-management-bg-tablet.jpg"
+  },
+  {
+   "file": "site-images/06-workforce-engagement-management-bg-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/workforce-engagement-management-bg-mobile.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Workforce-Engagement-Management-V2-1000X682_-Workforce-Management.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Workforce-Engagement-Management-V2-1000X682_-Quality-Management.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Workforce-Engagement-Management-V2-1000X682_-Performance-Management.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Workforce-Engagement-Management-V2-1000X682_Recording.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Workforce-Engagement-Management-V2-1000X682_Interactions-Hub.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Workforce-Engagement-Management-V2-1000X682_Playvox-by-NiCE.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-Desktop-Intelligence-Poster-3.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/11/Desktop-Intelligence-Poster-3.jpg"
+  },
+  {
+   "file": "site-images/14-SkyGen-1060x592-Case-Study.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/SkyGen-1060x592-Case-Study.jpg"
+  },
+  {
+   "file": "site-images/15-SkyGen-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/SkyGen-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/16-City-Furniture-1060x592-Case-Study.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/City-Furniture-1060x592-Case-Study.jpg"
+  },
+  {
+   "file": "site-images/17-City-Furniture-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/City-Furniture-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/18-Maps-Credit-Union-1060x592-Case-Study.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Maps-Credit-Union-1060x592-Case-Study.jpg"
+  },
+  {
+   "file": "site-images/19-MAPS-CREDIT-UNION-600x1120-3.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/MAPS-CREDIT-UNION-600x1120-3.jpg"
+  },
+  {
+   "file": "site-images/20-Teleperformance-1060x592-Case-Study.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Teleperformance-1060x592-Case-Study.jpg"
+  },
+  {
+   "file": "site-images/21-Teleperformance-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Teleperformance-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/22-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FTeleperformance-1060x592-Case-Study.jpg&w=3840&q=80"
+  },
+  {
+   "file": "site-images/23-Kaiser-Permanente-1060x592-Case-Study.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/Kaiser-Permanente-1060x592-Case-Study.jpg"
+  },
+  {
+   "file": "site-images/24-Kaiser-Permanente-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Kaiser-Permanente-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/25-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2FKaiser-Permanente-1060x592-Case-Study.jpg&w=3840&q=80"
+  },
+  {
+   "file": "site-images/26-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fimage1_8d3916.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/27-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-wfm-resources-1-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/28-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-wfm-resources-2-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/29-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-wfm-resources-3-2.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/30-cta-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/cta-bg.webp"
+  }
+ ]
+}

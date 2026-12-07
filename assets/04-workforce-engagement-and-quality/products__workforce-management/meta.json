@@ -1,0 +1,143 @@
+{
+ "category": "04-workforce-engagement-and-quality",
+ "url": "https://www.nice.com/products/workforce-management",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-features.png",
+  "sections/04-tabs-vertical.png",
+  "sections/05-video-section-nova.png",
+  "sections/06-success-stories.png",
+  "sections/07-button-links.png",
+  "sections/08-related-resources.png",
+  "sections/09-cta-section.png",
+  "sections/10-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "AI workforce management software for contact centers | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-workforce-management-bg-desktop_v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/workforce-management-bg-desktop_v2.jpg"
+  },
+  {
+   "file": "site-images/05-workforce-management-bg-tablet_v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/workforce-management-bg-tablet_v2.jpg"
+  },
+  {
+   "file": "site-images/06-workforce-management-bg-mobile_v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/workforce-management-bg-mobile_v2.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F10%2FWorkforce-Management-thumbnail_v2.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Workforce-Management-V1-1000X682_-Intelligent-forecasting.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F09%2F01_Scheduling.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F04%2Fworkforce-management-dropdown-image-3.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F04%2Fworkforce-management-dropdown-image-4.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Workforce-Management-V1-1000X682_Mobile-scheduling.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-nice-demo-video-workforce-management-thumb-1400px-1.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/nice-demo-video-workforce-management-thumb-1400px-1.png"
+  },
+  {
+   "file": "site-images/14-Dutch-Railways-1536x1000-Tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Dutch-Railways-1536x1000-Tablet.jpg"
+  },
+  {
+   "file": "site-images/15-Dutch-Railways-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Dutch-Railways-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/16-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fimage1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/17-Utah-Community-Credit-Union-1060x592-Case-Study.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Utah-Community-Credit-Union-1060x592-Case-Study.jpg"
+  },
+  {
+   "file": "site-images/18-600x1120.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/600x1120.jpg"
+  },
+  {
+   "file": "site-images/19-Vera-Bradley-1536x1000-Tablet-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/07/Vera-Bradley-1536x1000-Tablet-1.jpg"
+  },
+  {
+   "file": "site-images/20-Vera-Bradley-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Vera-Bradley-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/21-Lowes-1060x592-Case-Study.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Lowes-1060x592-Case-Study.jpg"
+  },
+  {
+   "file": "site-images/22-Lowes-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/Lowes-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/23-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FLowes-1060x592-Case-Study.jpg&w=3840&q=80"
+  },
+  {
+   "file": "site-images/24-oscar-health-success-story-desktop-1590x888-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/08/oscar-health-success-story-desktop-1590x888-1.jpg"
+  },
+  {
+   "file": "site-images/25-oscar-health-success-story-mobile-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/08/oscar-health-success-story-mobile-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/26-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F08%2Foscar-health-success-story-desktop-1590x888-1.jpg&w=3840&q=80"
+  },
+  {
+   "file": "site-images/27-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fyour-forecast-blog-Related-resource.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/28-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-knowledge-management-resources-3-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/29-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2Fnice-wfm-resources-1-2.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/30-cta-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/cta-bg.webp"
+  }
+ ]
+}

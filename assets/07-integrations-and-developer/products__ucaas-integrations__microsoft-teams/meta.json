@@ -1,0 +1,45 @@
+{
+ "category": "07-integrations-and-developer",
+ "url": "https://www.nice.com/products/ucaas-integrations/microsoft-teams",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-features.png",
+  "sections/03-related-resources.png",
+  "sections/04-contact-us.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Contact Center - CXone Microsoft Teams Integration | NiCE CX Products",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-ucaas-integrations-bg-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/ucaas-integrations-bg-desktop.jpg"
+  },
+  {
+   "file": "site-images/05-ucaas-integrations-bg-tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/ucaas-integrations-bg-tablet.jpg"
+  },
+  {
+   "file": "site-images/06-ucaas-integrations-bg-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/ucaas-integrations-bg-mobile.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fucaas-integrations-foreground.png&w=1920&q=80"
+  }
+ ]
+}

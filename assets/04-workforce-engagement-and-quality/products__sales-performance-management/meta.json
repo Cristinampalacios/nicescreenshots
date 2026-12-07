@@ -1,0 +1,101 @@
+{
+ "category": "04-workforce-engagement-and-quality",
+ "url": "https://www.nice.com/products/sales-performance-management",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-features.png",
+  "sections/04-two-column-section.png",
+  "sections/05-tabs-vertical.png",
+  "sections/06-success-stories.png",
+  "sections/07-cta-section.png",
+  "sections/08-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Sales Performance Management Software | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-Sales-Performance-Management_bg-gradient.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/08/Sales-Performance-Management_bg-gradient.png"
+  },
+  {
+   "file": "site-images/05-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F08%2FSPM-page_Hero-FG-Image.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/06-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fspm-product-block.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fspm-why-nice.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F08%2FSales-Crediting-1000x682-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F08%2FTerritory-and-Quota-Management-1000x682-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F08%2FIncentive-Compensation-Management-1000x682-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F08%2FPlan-modeling-and-adjustments-1000x682-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F08%2FTransparent-Payee-Experience-1000x682-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F08%2FPay-for-Performance-1000x682-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/14-consumer-success-story-desktop-1590x888-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/06/consumer-success-story-desktop-1590x888-1.jpg"
+  },
+  {
+   "file": "site-images/15-consumer-success-story-mobile-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/06/consumer-success-story-mobile-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/16-shaw-industries-success-story-desktop-1590x888-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/shaw-industries-success-story-desktop-1590x888-1.jpg"
+  },
+  {
+   "file": "site-images/17-shaw-industries-success-story-mobile-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/shaw-industries-success-story-mobile-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/18-reducing-sales-success-story-desktop-1590x888-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/reducing-sales-success-story-desktop-1590x888-1.jpg"
+  },
+  {
+   "file": "site-images/19-reducing-sales-success-story-mobile-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/reducing-sales-success-story-mobile-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/20-cta-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/cta-bg.webp"
+  }
+ ]
+}

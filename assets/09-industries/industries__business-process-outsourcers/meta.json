@@ -1,0 +1,102 @@
+{
+ "category": "09-industries",
+ "url": "https://www.nice.com/industries/business-process-outsourcers",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-features.png",
+  "sections/04-tabs-vertical.png",
+  "sections/05-success-stories.png",
+  "sections/06-features.png",
+  "sections/07-related-resources.png",
+  "sections/08-cta-section.png",
+  "sections/09-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "BPO Contact Center Software | NiCE CXone",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-business-process-outsourcers-bg-desktop_v3.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/business-process-outsourcers-bg-desktop_v3.jpg"
+  },
+  {
+   "file": "site-images/05-business-process-outsourcers-bg-tablet_v3.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/business-process-outsourcers-bg-tablet_v3.jpg"
+  },
+  {
+   "file": "site-images/06-business-process-outsourcers-bg-mobile_v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/business-process-outsourcers-bg-mobile_v2.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fbusiness-process-outsourcers-product-benefits.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fbpo-multi-client.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fbpo-staffing.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fbpo-ai-self-service.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fbpo-guidance-2.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fbpo-quality.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F09%2Ftravel-and-hospitality-d6.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/14-business-process-outsourcers-success-stories-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/11/business-process-outsourcers-success-stories-1.jpg"
+  },
+  {
+   "file": "site-images/15-business-process-outsourcers-success-stories-mb-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/11/business-process-outsourcers-success-stories-mb-1.jpg"
+  },
+  {
+   "file": "site-images/16-business-process-outsourcers-success-stories-2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/11/business-process-outsourcers-success-stories-2.jpg"
+  },
+  {
+   "file": "site-images/17-business-process-outsourcers-success-stories-mb-2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/11/business-process-outsourcers-success-stories-mb-2.jpg"
+  },
+  {
+   "file": "site-images/18-business-process-outsourcers-success-stories-4.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/11/business-process-outsourcers-success-stories-4.jpg"
+  },
+  {
+   "file": "site-images/19-business-process-outsourcers-success-stories-mb-4.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/11/business-process-outsourcers-success-stories-mb-4.jpg"
+  },
+  {
+   "file": "site-images/20-partners-login-bg.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/partners-login-bg.png"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "category": "06-routing-voice-and-digital",
+ "url": "https://www.nice.com/products/digital-customer-experience",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-two-column-section.png",
+  "sections/04-tabs-vertical.png",
+  "sections/05-success-stories.png",
+  "sections/06-related-resources.png",
+  "sections/07-cta-section.png",
+  "sections/08-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Digital Customer Engagement Software for CXone | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-omnichannel-routing-background-banner-desktop_v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/omnichannel-routing-background-banner-desktop_v2.jpg"
+  },
+  {
+   "file": "site-images/05-omnichannel-routing-background-banner-tablet_v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/omnichannel-routing-background-banner-tablet_v2.jpg"
+  },
+  {
+   "file": "site-images/06-omnichannel-routing-background-banner-mobile_v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/omnichannel-routing-background-banner-mobile_v2.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fai-agents-in-healthcare-the-digital-workforce-strategy-leaders-need-now-body-image-3.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fwhy-nice-digital-customer-experience.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fomnichannel-routing-dropdown-2_v2.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F08%2FNICE-Product-page-Images_Sabra-1000X682_Omnichannel-monitoring.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fworkflow-orchestrator-dropdown-image-1.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fomnichannel-routing-dropdown-4_v2.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fomnichannel-routing-dropdown-5_v2.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/14-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F12%2FNICE-Product-page-Images_Sabra-1000X682_Automatic-flow-builder.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/15-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2FEEM-Real-time-productivity-Alerts.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/16-moneygram-success-story-desktop-1590x888-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/moneygram-success-story-desktop-1590x888-1.jpg"
+  },
+  {
+   "file": "site-images/17-moneygram-success-story-mobile-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/moneygram-success-story-mobile-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/18-dominion-success-story-desktop-1590x888-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/dominion-success-story-desktop-1590x888-1.jpg"
+  },
+  {
+   "file": "site-images/19-dominion-success-story-mobile-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/dominion-success-story-mobile-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/20-scs-success-story-desktop-1590x888-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/scs-success-story-desktop-1590x888-1.jpg"
+  },
+  {
+   "file": "site-images/21-scs-success-story-mobile-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/scs-success-story-mobile-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/22-customer-direct-success-story-desktop-1590x888-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/customer-direct-success-story-desktop-1590x888-1.jpg"
+  },
+  {
+   "file": "site-images/23-customer-direct-new-success-story-mobile-600x1120-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/customer-direct-new-success-story-mobile-600x1120-1.jpg"
+  },
+  {
+   "file": "site-images/24-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fcustomer-direct-success-story-desktop-1590x888-1.jpg&w=3840&q=80"
+  },
+  {
+   "file": "site-images/25-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-proactive-engagement-resources-2-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/26-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F09%2FWFM-Strategic-Planning-Related-resource1.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/27-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnice-omnichannel-routing-resources-3-1.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/28-cta-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/cta-bg.webp"
+  }
+ ]
+}

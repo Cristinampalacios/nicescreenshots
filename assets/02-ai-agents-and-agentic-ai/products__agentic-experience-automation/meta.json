@@ -1,0 +1,142 @@
+{
+ "category": "02-ai-agents-and-agentic-ai",
+ "url": "https://www.nice.com/products/agentic-experience-automation",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-customer-story-cards.png",
+  "sections/03-video-section-nova.png",
+  "sections/04-custom-cta.png",
+  "sections/05-sticky-platform.png",
+  "sections/06-success-stories.png",
+  "sections/07-related-resources.png",
+  "sections/08-cta-section.png",
+  "sections/09-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Agentic Experience Automation | Autonomous CX | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-agentic_experience_automation-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/agentic_experience_automation-desktop.jpg"
+  },
+  {
+   "file": "site-images/05-agentic_experience_automation-tablet-v2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/agentic_experience_automation-tablet-v2.jpg"
+  },
+  {
+   "file": "site-images/06-Hero-background-mobile-sm.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/Hero-background-mobile-sm.png"
+  },
+  {
+   "file": "site-images/07-Bosch_white_v4.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/Bosch_white_v4.png"
+  },
+  {
+   "file": "site-images/08-Fabletics-white_v4.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/Fabletics-white_v4.png"
+  },
+  {
+   "file": "site-images/09-Frontier-Airlines-white_v4.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/Frontier-Airlines-white_v4.png"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2024%2F09%2Fnice-resources-testimonials-dutch-railways-720x400-2.webp&w=3840&q=80"
+  },
+  {
+   "file": "site-images/11-thys-demo-video-thumb-sm_v2.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/thys-demo-video-thumb-sm_v2.png"
+  },
+  {
+   "file": "site-images/12-forresterwave-2026-lp-fg-image_v4.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/forresterwave-2026-lp-fg-image_v4.png"
+  },
+  {
+   "file": "site-images/13-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fconversational-agentic-ai-sticky-platform.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/14-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fknowledge-management-sticky-platform.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/15-case-study-hyatt-case-study-thumbnail.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/12/case-study-hyatt-case-study-thumbnail.jpg"
+  },
+  {
+   "file": "site-images/16-case-study-hyatt-case-study-thumbnail-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/12/case-study-hyatt-case-study-thumbnail-mobile.jpg"
+  },
+  {
+   "file": "site-images/17-success-stories-henkel-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/success-stories-henkel-desktop.jpg"
+  },
+  {
+   "file": "site-images/18-success-stories-henkel-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/success-stories-henkel-mobile.jpg"
+  },
+  {
+   "file": "site-images/19-fairstone-boosts-loan-booking-by-10-with-nice-cxone-mpower-p",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/12/fairstone-boosts-loan-booking-by-10-with-nice-cxone-mpower-proactive-ai-agent-case-study-thumbnail.jpg"
+  },
+  {
+   "file": "site-images/20-fairstone-boosts-loan-booking-by-10-with-nice-cxone-mpower-p",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/12/fairstone-boosts-loan-booking-by-10-with-nice-cxone-mpower-proactive-ai-agent-case-study-thumbnail-mobile.jpg"
+  },
+  {
+   "file": "site-images/21-success-toyota-card-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/success-toyota-card-bg.webp"
+  },
+  {
+   "file": "site-images/22-success-toyota-card-bg-mobile.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/success-toyota-card-bg-mobile.webp"
+  },
+  {
+   "file": "site-images/23-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fsuccess-toyota-card-bg.webp&w=3840&q=80"
+  },
+  {
+   "file": "site-images/24-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F03%2FTrust-Center-Related-resource1.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/25-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F03%2FTrust-Center-Related-resource2.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/26-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F07%2FOne-Platform.-Every-Experience-related-resource_v2.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/27-agentic-AI-cta-bg.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/05/agentic-AI-cta-bg.jpg"
+  },
+  {
+   "file": "site-images/28-bosch_bg_card_v5.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/bosch_bg_card_v5.png"
+  },
+  {
+   "file": "site-images/29-toyota_bg_card_v5.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/toyota_bg_card_v5.png"
+  },
+  {
+   "file": "site-images/30-fabletics_bg_card_v6.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/07/fabletics_bg_card_v6.png"
+  }
+ ]
+}

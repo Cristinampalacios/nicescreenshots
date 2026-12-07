@@ -1,0 +1,107 @@
+{
+ "category": "09-industries",
+ "url": "https://www.nice.com/industries/financial-services",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-features.png",
+  "sections/04-video-section-nova.png",
+  "sections/05-tabs-vertical.png",
+  "sections/06-success-stories.png",
+  "sections/07-features.png",
+  "sections/08-related-resources.png",
+  "sections/09-cta-section.png",
+  "sections/10-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Financial Services Customer Experience Software | CX Solutions | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-financial-services-background-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/financial-services-background-desktop.jpg"
+  },
+  {
+   "file": "site-images/05-financial-services-background-tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/financial-services-background-tablet.jpg"
+  },
+  {
+   "file": "site-images/06-financial-services-background-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/financial-services-background-mobile.jpg"
+  },
+  {
+   "file": "site-images/07-NiCE-for-Financial-Services-thumbnail_v3.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/NiCE-for-Financial-Services-thumbnail_v3.png"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F04%2Ffinancial-services-dropdown-image-1.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F04%2Ffinancial-services-dropdown-image-2.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F04%2Ffinancial-services-dropdown-image-3.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F04%2Ffinancial-services-dropdown-image-4.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-fairstone-boosts-loan-booking-by-10-with-nice-cxone-mpower-p",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/12/fairstone-boosts-loan-booking-by-10-with-nice-cxone-mpower-proactive-ai-agent-case-study-thumbnail.jpg"
+  },
+  {
+   "file": "site-images/13-fairstone-boosts-loan-booking-by-10-with-nice-cxone-mpower-p",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/12/fairstone-boosts-loan-booking-by-10-with-nice-cxone-mpower-proactive-ai-agent-case-study-thumbnail-mobile.jpg"
+  },
+  {
+   "file": "site-images/14-markerstudy-distribution-improves-cx-and-vulnerable-customer",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/markerstudy-distribution-improves-cx-and-vulnerable-customer-care-with-nice-enlighten-ai-customer-stories-desktop.jpg"
+  },
+  {
+   "file": "site-images/15-markerstudy-distribution-improves-cx-and-vulnerable-customer",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/markerstudy-distribution-improves-cx-and-vulnerable-customer-care-with-nice-enlighten-ai-customer-stories-mobile_v3.jpg"
+  },
+  {
+   "file": "site-images/16-from-spreadsheets-to-ai-driven-analysis-automation-how-paypa",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/from-spreadsheets-to-ai-driven-analysis-automation-how-paypal-reinvented-cx-at-scale-with-nice-customer-stories-desktop_v2.jpg"
+  },
+  {
+   "file": "site-images/17-from-spreadsheets-to-ai-driven-analysis-automation-how-paypa",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/from-spreadsheets-to-ai-driven-analysis-automation-how-paypal-reinvented-cx-at-scale-with-nice-customer-stories-mobile.jpg"
+  },
+  {
+   "file": "site-images/18-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F04%2Fai-agents-for-financial-services-where-ai-meets-roi-related-resource.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/19-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F04%2Fthe-patient-as-consumer-era-delivering-retail-grade-experiences-in-healthcare-resource_v2.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/20-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F04%2Ftransforming-patient-engagement-and-operational-efficiency-resource.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/21-partners-login-bg.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/11/partners-login-bg.png"
+  }
+ ]
+}

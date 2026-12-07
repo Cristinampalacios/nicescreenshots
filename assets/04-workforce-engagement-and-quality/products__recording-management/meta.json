@@ -1,0 +1,89 @@
+{
+ "category": "04-workforce-engagement-and-quality",
+ "url": "https://www.nice.com/products/recording-management",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-features.png",
+  "sections/04-tabs-vertical.png",
+  "sections/05-video-section-nova.png",
+  "sections/06-success-stories.png",
+  "sections/07-cta-section.png",
+  "sections/08-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "AI Call Recording Software - Interaction Recording and Management | NiCE| NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-recording-management-background-banner-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/recording-management-background-banner-desktop.jpg"
+  },
+  {
+   "file": "site-images/05-recording-management-background-banner-tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/recording-management-background-banner-tablet.jpg"
+  },
+  {
+   "file": "site-images/06-recording-management-background-banner-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/recording-management-background-banner-mobile.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Frecording-management-foreground-banner.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F10%2FRecording-Management-thumbnail_v2.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Frecording-management-dropdown-1.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Frecording-management-dropdown-4.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Frecording-management-dropdown-5.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Frecording-management-dropdown-3.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F02%2Frecording-management-dropdown-2.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/14-nice-demo-video-recording-thumb-1400px-1.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/06/nice-demo-video-recording-thumb-1400px-1.png"
+  },
+  {
+   "file": "site-images/15-national-grid-builds-its-cloud-transformation-strategy-with-",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/national-grid-builds-its-cloud-transformation-strategy-with-nice-increasing-analytical-efficiency-resource-desktop.jpg"
+  },
+  {
+   "file": "site-images/16-national-grid-builds-its-cloud-transformation-strategy-with-",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/national-grid-builds-its-cloud-transformation-strategy-with-nice-increasing-analytical-efficiency-resource-mobile.jpg"
+  },
+  {
+   "file": "site-images/17-cta-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/cta-bg.webp"
+  }
+ ]
+}

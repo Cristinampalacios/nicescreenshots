@@ -1,0 +1,99 @@
+{
+ "category": "01-platform-cxone-mpower",
+ "url": "https://www.nice.com/platform/agent-workspace",
+ "files": [
+  "00-hero-1920x1080.png",
+  "01-fullpage.png",
+  "sections/01-page-hero-nova.png",
+  "sections/02-two-column-section.png",
+  "sections/03-features.png",
+  "sections/04-tabs-vertical.png",
+  "sections/05-video-section-nova.png",
+  "sections/06-success-stories.png",
+  "sections/07-button-links.png",
+  "sections/08-related-resources.png",
+  "sections/09-cta-section.png",
+  "sections/10-faq-content.png"
+ ],
+ "status": "ok",
+ "http": 200,
+ "title": "Agent Workspace Software | NiCE",
+ "images": [
+  {
+   "file": "site-images/01-CXone-black-blue.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/04/CXone-black-blue.png"
+  },
+  {
+   "file": "site-images/02-Gartner-MQ-2025-Nav-877x364-final.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/09/Gartner-MQ-2025-Nav-877x364-final.jpg"
+  },
+  {
+   "file": "site-images/03-nice-cognigy-nav-ad-877x364-1.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2024/11/nice-cognigy-nav-ad-877x364-1.jpg"
+  },
+  {
+   "file": "site-images/04-voice-of-the-customer-background-image-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/voice-of-the-customer-background-image-desktop.jpg"
+  },
+  {
+   "file": "site-images/05-voice-of-the-customer-background-image-tablet.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/voice-of-the-customer-background-image-tablet.jpg"
+  },
+  {
+   "file": "site-images/06-voice-of-the-customer-background-image-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/voice-of-the-customer-background-image-mobile.jpg"
+  },
+  {
+   "file": "site-images/07-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F10%2FAgent-Workspace-thumbnail_v2.webp&w=1920&q=80"
+  },
+  {
+   "file": "site-images/08-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Proactive-Engagement-V1-1000X682_Mix-things-up.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/09-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_AI-Orchestrator_Product-Benefits-Image_V1-1000X682.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/10-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Copilot-for-Supervisors-V2-1000X682_Root-cause-insights.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/11-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNICE-Product-page-Images_Proactive-Engagement_Product-Benefits-Image_V2-1000X682.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/12-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2025%2F05%2FNICE-Product-page-Images_Workforce-Engagement-Management-V1-840X573_-Performance-Management.png&w=1920&q=80"
+  },
+  {
+   "file": "site-images/13-nice-demo-video-thumb-1400px-1.png",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/nice-demo-video-thumb-1400px-1.png"
+  },
+  {
+   "file": "site-images/14-OES-success-story-desktop2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/OES-success-story-desktop2.jpg"
+  },
+  {
+   "file": "site-images/15-OES-success-story-mobile2.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/02/OES-success-story-mobile2.jpg"
+  },
+  {
+   "file": "site-images/16-n-allo-success-story-desktop.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/n-allo-success-story-desktop.jpg"
+  },
+  {
+   "file": "site-images/17-n-allo-success-story-mobile.jpg",
+   "src": "https://resources.nice.com/wp-content/uploads/2026/03/n-allo-success-story-mobile.jpg"
+  },
+  {
+   "file": "site-images/18-image",
+   "src": "https://www.nice.com/_next/image?url=https%3A%2F%2Fresources.nice.com%2Fwp-content%2Fuploads%2F2026%2F03%2FGive-your-empoloyees-CX-AI-Copilot-Related-resource.jpg&w=1920&q=80"
+  },
+  {
+   "file": "site-images/19-cta-bg.webp",
+   "src": "https://resources.nice.com/wp-content/uploads/2025/05/cta-bg.webp"
+  }
+ ]
+}
